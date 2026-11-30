@@ -138,16 +138,46 @@ const cell = (p: any, slug: string) => {
   </section>
 
   <section id="comment-choisir">
-    <h2>Comment choisir une solution de roleplay IA</h2>
+    <h2>De la présélection à une décision traçable</h2>
+    <p>Partez d'un résultat attendu, pas d'une démonstration produit. Le guide de sourçage de la Direction des achats de l'État recommande une expression fonctionnelle du besoin, un questionnaire transmis en amont et des conditions d'échange comparables. Le guide public d'achat de solutions d'IA ajoute la protection et la sécurité des données, la conformité, la maîtrise des évolutions et la réversibilité. Guide RH adapte ces principes au roleplay IA ; ils ne remplacent pas les règles d'achat propres à votre organisation.</p>
+
+    <TableScroll label="Étapes de sélection d'une solution de roleplay IA" minWidth="52rem">
+      <table>
+        <caption class="text-left text-sm text-muted">Parcours proposé : chaque étape produit une preuve réutilisable pour la décision.</caption>
+        <thead><tr><th scope="col">Étape</th><th scope="col">Question</th><th scope="col">Preuve à conserver</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Besoin</th><td>Quelle conversation, pour quel public et quelle tâche réelle doit évoluer ?</td><td>Cas d'usage, situation de départ, résultat observable, propriétaire métier et limites d'usage.</td></tr>
+          <tr><th scope="row">Présélection documentaire</th><td>Quelles offres satisfont les exigences éliminatoires sur le périmètre acheté ?</td><td>Réponses sourcées, documents datés, fonctions incluses ou optionnelles et points restant à vérifier.</td></tr>
+          <tr><th scope="row">Démonstration cadrée</th><td>Comment chaque solution traite-t-elle le même scénario et les mêmes exceptions ?</td><td>Questionnaire commun, ordre du jour, version du produit et réponses écrites aux écarts.</td></tr>
+          <tr><th scope="row">Pilote comparable</th><td>Le scénario, le feedback et les flux fonctionnent-ils avec les utilisateurs et systèmes prévus ?</td><td>Protocole, observations, erreurs, désaccords humains, coûts et résultats non sélectionnés.</td></tr>
+          <tr><th scope="row">Décision</th><td>Quels bénéfices, risques, exceptions et coûts justifient le choix ?</td><td>Matrice finale, conditions contractuelles, responsables des risques ouverts et règle de réexamen.</td></tr>
+        </tbody>
+      </table>
+    </TableScroll>
+
+    <h3>Séparer les exigences éliminatoires des critères pondérés</h3>
+    <p>Une note globale ne doit pas compenser une exigence indispensable. Avant de consulter le classement, classez chaque exigence dans l'une des trois catégories suivantes :</p>
+    <ul class="list">
+      <li><strong>Éliminatoire :</strong> absence incompatible avec le projet, par exemple une langue, un parcours accessible, un lieu de traitement autorisé, une suppression vérifiable ou un flux LMS obligatoire.</li>
+      <li><strong>Pondérée :</strong> différence de qualité à comparer, par exemple l'utilité du feedback, l'édition de scénarios, l'administration ou l'accompagnement.</li>
+      <li><strong>À confirmer au pilote :</strong> capacité que la documentation ne suffit pas à établir, par exemple la compréhension du français métier, la stabilité du personnage ou la reprise d'une session.</li>
+    </ul>
+    <p>Définissez les seuils, pondérations et preuves acceptables avant de voir les résultats. Les notes Guide RH servent à explorer la documentation du panel ; elles ne remplacent pas cette grille projet.</p>
+
+    <h3>Envoyer le même dossier aux solutions présélectionnées</h3>
     <ol class="list">
-      <li><strong>Partez du cas d'usage</strong>, pas de l'outil : quelle conversation vos collaborateurs doivent-ils mieux mener dans six mois ?</li>
-      <li><strong>Testez le français</strong> sur un vrai scénario métier : accents, tournures, réactions du personnage aux réponses inattendues.</li>
-      <li><strong>Vérifiez la donnée</strong> : où sont stockées les sessions, quels modèles IA les traitent, combien de temps elles sont conservées, qui y accède.</li>
-      <li><strong>Regardez le feedback</strong>, pas le score : est-il argumenté, relié à des critères explicites, actionnable ?</li>
-      <li><strong>Demandez un éditeur de scénarios</strong> si vos situations sont spécifiques ; un catalogue fermé s'use vite.</li>
-      <li><strong>Cadrez l'usage des résultats</strong> avec le CSE et la DPO avant le pilote : résultats privés, information des salariés, supervision humaine.</li>
-      <li><strong>Comparez le coût total</strong> : licence, création de scénarios, accompagnement, intégration LMS.</li>
+      <li><strong>Scénario commun :</strong> personnage, objectif, informations disponibles, limites, issues acceptables, erreurs critiques et règle d'escalade.</li>
+      <li><strong>Format réellement acheté :</strong> texte, voix ou avatar, langues, appareils, réseau, accessibilité et alternative prévue.</li>
+      <li><strong>Grille et relecture :</strong> critères observables, extraits justifiant le feedback, plusieurs relecteurs humains et traitement des désaccords.</li>
+      <li><strong>Chaîne de données :</strong> entrées, modèles, sorties, journaux, sous-traitants, lieux, accès, conservation, suppression et réutilisation ; voir <a href="/roleplay-ia/rgpd-hebergement">RGPD et hébergement</a>.</li>
+      <li><strong>Flux techniques :</strong> identité, inscription, lancement, reprise, complétion, score éventuel, export et désactivation ; voir <a href="/roleplay-ia/integration-lms">intégration LMS</a>.</li>
+      <li><strong>Coût comparable :</strong> hypothèses basse, centrale et haute, services, dépassements, coûts internes et sortie ; voir <a href="/roleplay-ia/prix">prix et coût complet</a>.</li>
     </ol>
+
+    <h3>Décider avec les résultats complets, y compris les échecs</h3>
+    <p>Conservez les tentatives interrompues, les feedbacks contestés, les utilisateurs qui n'ont pas terminé et le temps humain de préparation ou de revue. Ne comparez pas une démonstration préparée par un éditeur à un pilote autonome d'un autre. Le compte rendu doit distinguer ce qui a été observé, déclaré, contractuellement promis ou laissé ouvert.</p>
+    <p>Si le dispositif sert seulement à l'entraînement privé, ne le décrivez pas comme un système d'évaluation professionnelle. Si des résultats individuels sont transmis au management ou peuvent influencer une décision d'emploi, faites examiner la finalité, l'information, les accès, le dialogue social et les obligations applicables avant le déploiement. La CNIL demande notamment des méthodes objectives et transparentes pour l'évaluation des salariés et limite l'accès aux personnes habilitées.</p>
+    <p class="text-sm text-muted">Cette méthode est proposée par Guide RH et n'a pas été exécutée sur les solutions du panel. Une absence d'information publique n'établit pas l'absence d'une fonction : elle devient une question et une preuve à obtenir.</p>
   </section>
 
   <Faq items={FAQ_ROLEPLAY} />
@@ -158,6 +188,7 @@ const cell = (p: any, slug: string) => {
     <ul class="list">
       {providers.map((p) => (<li>{p.name} : {p.sources.map((s, i) => (<><a href={s} rel="noopener">{new URL(s).hostname}</a>{i < p.sources.length - 1 ? ', ' : ''}</>))}</li>))}
     </ul>
+    <p>Sources officielles de la méthode d'achat relues le 30 novembre 2026 : <a href="https://www.economie.gouv.fr/files/files/directions_services/dae/doc/Guide_sourcing.pdf" rel="noopener">Direction des achats de l'État, sourçage opérationnel</a>, <a href="https://www.numerique.gouv.fr/actualites/achats-publics-guide-pratique-achats-intelligence-artificielle/" rel="noopener">DINUM, guide pratique des achats d'intelligence artificielle</a>, <a href="https://www.numerique.gouv.fr/actualites/publication-guide-accessibilite-numerique-acheteurs-publics/" rel="noopener">DINUM, accessibilité numérique dans les achats</a> et <a href="https://www.cnil.fr/fr/levaluation-annuelle-des-salaries-droits-et-obligations-des-employeurs" rel="noopener">CNIL, évaluation des salariés</a>.</p>
     <p>Historique des changements de ce comparatif : <a href="/journal">journal des mises à jour</a>.</p>
   </section>
 </Base>
