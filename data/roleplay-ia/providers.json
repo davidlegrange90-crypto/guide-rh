@@ -1,6 +1,6 @@
 {
   "category": "roleplay-ia",
-  "updated": "2026-10-30",
+  "updated": "2026-12-01",
   "providers": [
     {
       "slug": "coachello",
@@ -141,7 +141,7 @@
     {
       "slug": "face-up",
       "name": "Face Up",
-      "url": "https://face-up.fr/",
+      "url": "https://face-up.ai/",
       "country": "France / Belgique",
       "international": false,
       "description": "Outil auteur de simulations conversationnelles IA pour la vente, la relation client, le management et les situations RH, avec voix et avatars.",
@@ -155,97 +155,99 @@
         "managers",
         "feedback",
         "gestion-des-conflits",
+        "onboarding",
         "recrutement"
       ],
       "public_claims": {
-        "rgpd": "Face Up déclare un hébergement dans l’Union européenne, un chiffrement AES-256 au repos et TLS 1.2+ en transit, l’absence d’entraînement sur les contenus de session et une conservation des enregistrements audiovisuels de 30 jours par défaut. DPA, sous-traitants et configuration contractuelle restent à vérifier.",
-        "integrations": "SCORM 1.2/2004 et LTI 1.3 annoncés dans toutes les offres ; SSO SAML/OIDC, CRM, SIRH et API annoncés dans l’offre Enterprise. La configuration exacte reste à tester avec le LMS retenu.",
-        "clients": "Eurotunnel, Crédit Agricole, Generali, Lefebvre Dalloz, Amue, URGO Medical, Supermarchés Match et Cegos apparaissent dans les pages éditeur consultées. Les logos et le cas Eurotunnel ne constituent pas une validation indépendante des résultats.",
-        "pricing": "La page tarifs affiche une offre de lancement à partir de 2 700 € pour deux mois et jusqu’à 75 utilisateurs. Les abonnements récurrents sont décrits par session ou licence, sans prix unitaire public.",
+        "rgpd": "Face Up déclare un hébergement à Paris, l’absence d’entraînement des modèles sur les échanges et un enregistrement audio-vidéo désactivé par défaut. La politique du site renvoie les traitements réalisés dans la solution au DPA conclu avec chaque client ; demander ce DPA, les sous-traitants, les transferts, les durées et la configuration achetée.",
+        "integrations": "SCORM 1.2/2004 et LTI 1.3 sont annoncés dans les offres, avec des flux distincts de complétion, score ou note. SSO SAML/OIDC, CRM, SIRH et API sont annoncés selon l’offre. La configuration exacte reste à recetter avec le LMS retenu.",
+        "clients": "Eurotunnel, Urgo Médical, Maison Lyovel, Carrefour, Galaxie Conseil, Cegos, AGS et Bluelink apparaissent sur les pages éditeur consultées. Les logos, citations et cas publiés par Face Up ne constituent pas une validation indépendante des usages ou résultats.",
+        "pricing": "La page tarifs ne publie plus de montant. Elle décrit des licences annuelles à partir de dix utilisateurs pour l’offre Standard, une offre Enterprise à l’échelle du groupe et, pour les organismes de formation, une facturation à la session ou à la licence. Prix et options restent sur proposition.",
         "qualiopi": "Face Up explique comment ses traces peuvent contribuer à quatre indicateurs Qualiopi. La page consultée ne prouve pas que l’achat du logiciel est certifié ou automatiquement finançable par un OPCO."
       },
       "sources": [
-        "https://face-up.fr/",
-        "https://face-up.fr/solution/roleplays",
-        "https://face-up.fr/enterprise",
-        "https://face-up.fr/training-organization",
-        "https://face-up.fr/solution/debriefing",
-        "https://face-up.fr/legal/privacy-policy",
-        "https://face-up.fr/legal/ai-transparency",
-        "https://face-up.fr/tarifs"
+        "https://face-up.ai/solution/roleplays",
+        "https://face-up.ai/solution/studio-sam",
+        "https://face-up.ai/integrations",
+        "https://face-up.ai/training-organization",
+        "https://face-up.ai/solution/debriefing",
+        "https://face-up.ai/customer-service",
+        "https://face-up.ai/legal/privacy-policy",
+        "https://face-up.ai/legal/ai-transparency",
+        "https://face-up.ai/pricing"
       ],
       "disclosure": "Aucun lien commercial déclaré avec Guide RH.",
       "ideal_for": "Organisations qui veulent créer leurs propres simulations pour la vente, la relation client, le management et l’entraînement à des conversations RH.",
       "strengths": [
         "Outil auteur, débrief verbal et non verbal, suivi par cohorte et exports documentés par l’éditeur.",
-        "SCORM 1.2/2004 et LTI 1.3 annoncés dans toutes les offres ; SSO, CRM, SIRH et API selon l’offre.",
+        "SCORM 1.2/2004 et LTI 1.3 documentés, avec les flux attendus ; SSO, CRM, SIRH et API selon l’offre.",
         "Formats annoncés : voix et avatar."
       ],
       "limits": [
-        "Seule l’offre de lancement affiche un montant ; le prix unitaire des abonnements et le coût total des options nécessitent un devis.",
+        "Aucun montant n’est publié sur la page tarifs actuelle ; licences, sessions, création, intégrations, accompagnement et options nécessitent une proposition comparable.",
         "La qualité du feedback, la latence et le niveau de personnalisation doivent être validés sur un pilote avec vos propres scénarios.",
         "Face Up présente le débrief comme pédagogique et non destiné au recrutement, à la sélection ou aux décisions de carrière ; cadrer les accès et usages des scores."
       ],
-      "pricing_public": "Offre de lancement affichée à partir de 2 700 € pour deux mois et jusqu’à 75 utilisateurs ; abonnements sur devis.",
-      "french_clients": "Eurotunnel, Crédit Agricole, Generali, Lefebvre Dalloz, Amue, URGO Medical, Supermarchés Match et Cegos apparaissent sur les pages éditeur consultées ; résultats non vérifiés indépendamment.",
+      "pricing_public": "Aucun montant public sur la page consultée le 1er décembre 2026. Licences annuelles à partir de dix utilisateurs en Standard, offre Enterprise et facturation à la session ou à la licence pour les organismes de formation, sur proposition.",
+      "french_clients": "Eurotunnel, Urgo Médical, Maison Lyovel, Carrefour, Galaxie Conseil, Cegos, AGS et Bluelink apparaissent sur les pages éditeur consultées ; usages et résultats non vérifiés indépendamment.",
       "tested_on": null,
-      "test_notes": "Analyse documentaire réalisée à partir des informations publiques de l’éditeur. Aucun test standardisé Guide RH n’a encore été publié pour cette solution.",
+      "test_notes": "Revue documentaire du 1er décembre 2026 fondée sur les pages officielles actuelles de Face Up. Les anciennes URL face-up.fr redirigent vers face-up.ai. Aucun test standardisé, audit de conformité ou vérification des résultats éditeur n’a été réalisé par Guide RH ; les notes numériques restent inchangées.",
       "right_of_reply": "",
       "scores": {
         "langue-francaise": {
           "score": 5,
           "evidence": "L’éditeur présente des démonstrations en français et annonce plus de 60 langues. La reconnaissance, la restitution et la stabilité du français n’ont pas été testées par Guide RH.",
-          "source": "https://face-up.fr/enterprise"
+          "source": "https://face-up.ai/solution/studio-sam"
         },
         "rgpd-hebergement": {
           "score": 4.5,
-          "evidence": "La politique de confidentialité déclare un hébergement dans l’Union européenne, un chiffrement AES-256 au repos et TLS 1.2+ en transit, aucune utilisation des contenus pour entraîner les modèles et 30 jours de conservation par défaut pour les enregistrements activés. Guide RH n’a pas audité le DPA, les sous-traitants ni la configuration contractuelle.",
-          "source": "https://face-up.fr/legal/privacy-policy"
+          "evidence": "La page de transparence IA déclare des données hébergées à Paris, l’absence d’entraînement sur les échanges et un enregistrement audio-vidéo désactivé par défaut. La politique du site renvoie le traitement de la solution au DPA client. Guide RH n’a pas audité ce DPA, les sous-traitants, les transferts, les durées ni la configuration contractuelle.",
+          "source": "https://face-up.ai/legal/ai-transparency"
         },
         "ai-act": {
           "score": 4.5,
           "evidence": "L’éditeur se qualifie de fournisseur, classe son système à risque minimal pour l’usage pédagogique décrit et documente l’information avant et pendant l’interaction, le marquage des contenus et la supervision humaine. Cette analyse éditeur ne couvre pas une réutilisation des scores pour une décision RH et ne constitue pas un avis juridique indépendant.",
-          "source": "https://face-up.fr/legal/ai-transparency"
+          "source": "https://face-up.ai/legal/ai-transparency"
         },
         "qualiopi-opco": {
           "score": 5,
           "evidence": "Face Up relie ses scénarios, débriefs et traces de progression aux indicateurs Qualiopi 5, 12, 17 et 19. Cela ne prouve ni une certification Qualiopi du logiciel ni une prise en charge OPCO automatique ; vérifier le prestataire, le parcours et l’accord de financement.",
-          "source": "https://face-up.fr/training-organization"
+          "source": "https://face-up.ai/training-organization"
         },
         "scenarios-personnalisables": {
           "score": 4.5,
-          "evidence": "La page produit indique que l’IA génère un roleplay à partir d’une description et couvre des contextes de management, vente, relation client, santé et industrie.",
-          "source": "https://face-up.fr/solution/roleplays"
+          "evidence": "Le studio SAM est présenté comme générant persona, scène, scénario, débrief et aide-mémoire à partir d’une description et de documents, avec modification de bout en bout. Exactitude, confidentialité des documents et effort de validation restent à vérifier sur le périmètre acheté.",
+          "source": "https://face-up.ai/solution/studio-sam"
         },
         "voix-ou-texte": {
           "score": 4.5,
           "evidence": "Deux modes sont documentés par l’éditeur : conversation vocale et avatar conversationnel. Aucun test Guide RH de latence ou de compréhension n’a été réalisé.",
-          "source": "https://face-up.fr/solution/roleplays"
+          "source": "https://face-up.ai/solution/roleplays"
         },
         "analytics-feedback": {
           "score": 4,
           "evidence": "Face Up documente autoévaluation, score selon la grille du formateur, transcription, points forts, axes de progrès, plan d’action, replay horodaté et suivi de cohorte. La pertinence et la reproductibilité annoncée du débrief restent à valider sur un pilote.",
-          "source": "https://face-up.fr/solution/debriefing"
+          "source": "https://face-up.ai/solution/debriefing"
         },
         "integration-lms": {
           "score": 5,
-          "evidence": "L’éditeur annonce SCORM 1.2/2004 et LTI 1.3 dans toutes les offres, puis SSO SAML/OIDC, CRM, SIRH et API dans l’offre Enterprise. Versions, données remontées et compatibilité avec le LMS cible doivent être testées.",
-          "source": "https://face-up.fr/enterprise"
+          "evidence": "L’éditeur documente SCORM 1.2/2004 et LTI 1.3, avec complétion et score en SCORM et note dans le carnet en LTI. SSO SAML/OIDC, CRM, SIRH et API dépendent de l’offre. Versions, identités, données remontées et compatibilité avec le LMS cible doivent être testées.",
+          "source": "https://face-up.ai/integrations"
         },
         "prix": {
           "score": 2.5,
-          "evidence": "La page tarifs distingue facturation par session, par licence et abonnement. Elle affiche une offre de lancement à partir de 2 700 € pour deux mois, mais pas le prix unitaire récurrent ni toutes les options.",
-          "source": "https://face-up.fr/tarifs"
+          "evidence": "La page tarifs ne publie aucun montant. Elle décrit des licences annuelles à partir de dix utilisateurs en Standard, une offre Enterprise et, pour les organismes de formation, une facturation à la session ou à la licence. La proposition dépend notamment du pic d’apprenants actifs, de la création et des intégrations.",
+          "source": "https://face-up.ai/pricing"
         },
         "coaching-humain": {
           "score": 1.5,
-          "evidence": "La documentation place le formateur au centre : il crée les critères, accède aux sessions et conduit le débrief ; l’équipe Face Up accompagne les premiers scénarios. Aucune séance de coaching humain incluse avec un coach nommé n’est documentée dans les pages consultées.",
-          "source": "https://face-up.fr/enterprise"
+          "evidence": "La documentation place le formateur au centre et décrit une prise en main, la co-création des premiers scénarios, un CSM selon l’offre et du support. Aucune séance individuelle avec un coach humain nommé pour l’apprenant n’est documentée dans les pages consultées.",
+          "source": "https://face-up.ai/pricing"
         },
         "references-france": {
           "score": 4.5,
-          "evidence": "La page Enterprise affiche plusieurs organisations françaises et décrit un cas Eurotunnel/CIFFCO. Il s’agit d’une publication de l’éditeur : Guide RH n’a pas vérifié le périmètre, les résultats ni l’autorisation d’usage de chaque logo.",
-          "source": "https://face-up.fr/enterprise"
+          "evidence": "Les pages actuelles affichent plusieurs organisations françaises et décrivent un cas Eurotunnel/CIFFCO ainsi que des usages de relation client et d’onboarding. Il s’agit de publications de l’éditeur : Guide RH n’a pas vérifié le périmètre, les résultats ni l’autorisation d’usage de chaque logo.",
+          "source": "https://face-up.ai/customer-service"
         }
       },
       "changelog": [
@@ -268,6 +270,10 @@
         {
           "date": "2026-10-25",
           "note": "Actualisation des preuves RGPD et AI Act, correction de la portée Qualiopi, ajout des cas feedback, conflit et recrutement, et sources sur les onze critères ; notes inchangées."
+        },
+        {
+          "date": "2026-12-01",
+          "note": "Migration des sources vers face-up.ai, retrait du tarif de lancement qui n’est plus publié, actualisation des offres, de l’hébergement, des intégrations et des références, et ajout de l’onboarding explicitement documenté ; notes inchangées."
         }
       ]
     },
