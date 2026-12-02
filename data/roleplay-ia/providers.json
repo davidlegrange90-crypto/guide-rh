@@ -1,6 +1,6 @@
 {
   "category": "roleplay-ia",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "providers": [
     {
       "slug": "coachello",
@@ -294,24 +294,26 @@
         "equipes-commerciales",
         "relation-client",
         "feedback",
-        "recrutement"
+        "recrutement",
+        "gestion-des-conflits"
       ],
       "public_claims": {
-        "rgpd": "Reality Academy publie un hébergement annoncé chez Scaleway à Paris, du chiffrement et des engagements de non-entraînement chez plusieurs sous-traitants IA. Ces informations sont déclaratives et n’ont pas été auditées par Guide RH.",
-        "integrations": "SCORM, intégrable dans tout LMS",
-        "clients": "La page d’accueil affiche notamment Crédit Agricole, SNCF, L’Oréal, Société Générale et MAIF parmi les organisations de référence de Reality Academy. Elle ne précise pas lesquelles utilisent Roleplay IA ni le périmètre des déploiements.",
-        "pricing": "Montants non publiés. L’éditeur présente trois modalités : scénarios prêts à l’emploi personnalisables, conception sur mesure avec une équipe pédagogique et création autonome avec Roleplay Creator.",
+        "rgpd": "Reality Academy déclare un hébergement Scaleway à Paris et le recours à Gemini, ElevenLabs et OpenAI pour certaines fonctions IA. Sa page de conformité se présente aussi comme « Controller RGPD unique » : les rôles de responsable de traitement et de sous-traitant doivent donc être clarifiés dans le DPA selon le déploiement réel. Ces informations déclaratives n’ont pas été auditées par Guide RH.",
+        "integrations": "SCORM 1.2, intégrable dans un LMS",
+        "clients": "La page d’accueil affiche notamment Groupe ADP, GMF, Caterpillar, L’Oréal, SNCF, Association Prévention MAIF, Ville de Paris, Groupe BPCE, Ministère de la Justice, Foncia, Renault et Safran parmi les références générales de Reality Academy. Elle ne précise pas lesquelles utilisent Roleplay IA ni le périmètre des déploiements.",
+        "pricing": "Montants non publiés : la page d’accueil indique un tarif sur devis dépendant du nombre de personnes, des modalités et de la personnalisation. L’éditeur décrit trois modes de déploiement : scénarios prêts à l’emploi, conception avec son agence et création autonome avec Roleplay Creator.",
         "qualiopi": "Reality Academy se déclare certifié Qualiopi et présente un financement OPCO possible. Le numéro 11756139875 affiché en pied de page est celui d’enregistrement de l’organisme de formation ; aucun certificat Qualiopi ni son périmètre n’est lié sur les pages consultées."
       },
       "sources": [
         "https://www.reality-academy.fr/roleplay-ia",
         "https://www.reality-academy.fr/blog/eu-ai-act-formation-ia-conformite",
-        "https://www.reality-academy.fr/"
+        "https://www.reality-academy.fr/",
+        "https://www.reality-academy.fr/blog/soft-skills-managers-ia"
       ],
       "disclosure": "Aucun lien commercial déclaré avec Guide RH.",
       "ideal_for": "Organisations recherchant des simulations vocales pour le management, le feedback, la vente, la relation client ou la formation au recrutement inclusif.",
       "strengths": [
-        "Intégrations annoncées : SCORM, intégrable dans tout LMS.",
+        "Intégration annoncée : paquet SCORM 1.2 pour diffusion dans un LMS.",
         "Formats annoncés : texte, voix, avatar.",
         "Rapport individuel annoncé sur 18 critères, avec vue globale pour les formateurs et administrateurs."
       ],
@@ -319,27 +321,28 @@
         "Montants non publiés : demander un devis détaillant conception, personnalisation, intégration LMS, volume d’utilisateurs ou de sessions et accompagnement.",
         "Le certificat Qualiopi, son titulaire et son périmètre doivent être vérifiés ; la prise en charge OPCO n’est pas automatique.",
         "Les organisations citées le sont pour l’offre Reality Academy au sens large ; la page consultée ne documente pas leur usage de Roleplay IA.",
+        "Le DPA doit préciser les rôles RGPD du client et de Reality Academy, les sous-traitants IA, les transferts, les durées et l’exercice des droits.",
         "La qualité du feedback, la latence et le niveau de personnalisation doivent être validés sur un pilote avec vos propres scénarios."
       ],
-      "pricing_public": "Montants non publiés ; trois modalités de déploiement sont décrites par l’éditeur.",
-      "french_clients": "Crédit Agricole, SNCF, L’Oréal, Société Générale et MAIF sont affichés parmi les références générales de Reality Academy ; usage de Roleplay IA non précisé.",
+      "pricing_public": "Montants non publiés ; devis annoncé selon le nombre de personnes, les modalités et la personnalisation.",
+      "french_clients": "Groupe ADP, GMF, L’Oréal, SNCF, Association Prévention MAIF, Ville de Paris, Groupe BPCE, Ministère de la Justice, Foncia, Renault et Safran sont affichés parmi les références générales ; usage de Roleplay IA non précisé.",
       "tested_on": null,
-      "test_notes": "Analyse documentaire réalisée à partir des informations publiques de l’éditeur. Aucun test standardisé Guide RH n’a encore été publié pour cette solution.",
+      "test_notes": "Analyse documentaire actualisée le 2 décembre 2026 à partir des informations publiques de l’éditeur. Aucun test standardisé Guide RH n’a encore été publié pour cette solution.",
       "right_of_reply": "",
       "scores": {
         "langue-francaise": {
           "score": 5,
-          "evidence": "La solution et ses scénarios sont présentés en français par un organisme français. La qualité linguistique en session n’a pas été testée par Guide RH.",
+          "evidence": "La solution est présentée en français et la page produit annonce un fonctionnement multilingue. La qualité linguistique, les accents et les changements de langue en session n’ont pas été testés par Guide RH.",
           "source": "https://www.reality-academy.fr/roleplay-ia"
         },
         "rgpd-hebergement": {
           "score": 3,
-          "evidence": "Reality Academy annonce un hébergement chez Scaleway à Paris, le chiffrement en transit et au repos, des sauvegardes chiffrées et la suppression ou l’anonymisation sur demande. Les éléments contractuels restent à vérifier.",
+          "evidence": "Reality Academy annonce un hébergement Scaleway à Paris, du chiffrement, des sauvegardes de 7 à 30 jours et le recours à Gemini, ElevenLabs et OpenAI. Sa page se dit aussi « Controller RGPD unique » : le DPA doit clarifier les rôles, sous-traitants, transferts, durées et droits selon le déploiement.",
           "source": "https://www.reality-academy.fr/blog/eu-ai-act-formation-ia-conformite"
         },
         "ai-act": {
           "score": 3,
-          "evidence": "L’éditeur décrit ses sous-traitants IA, les usages de données et des CGU IA datées de juin 2026. Guide RH n’a pas audité l’application de ces mesures ni l’usage prévu par le client.",
+          "evidence": "L’éditeur décrit les services IA mobilisés, les usages de données et des CGU IA v1.1 datées de juin 2026. Cette publication ne constitue ni un audit de conformité ni une qualification du risque du cas d’usage client.",
           "source": "https://www.reality-academy.fr/blog/eu-ai-act-formation-ia-conformite"
         },
         "qualiopi-opco": {
@@ -349,7 +352,7 @@
         },
         "scenarios-personnalisables": {
           "score": 4,
-          "evidence": "Reality Academy présente des roleplays conçus sur mesure pour le management, la vente, la relation client, les RPS et la diversité.",
+          "evidence": "Reality Academy présente trois modes : scénarios prêts à l’emploi, conception avec son agence et création autonome via Roleplay Creator, pour le management, la vente, la relation client, les RPS et la diversité.",
           "source": "https://www.reality-academy.fr/roleplay-ia"
         },
         "voix-ou-texte": {
@@ -364,13 +367,13 @@
         },
         "integration-lms": {
           "score": 4.5,
-          "evidence": "La page produit annonce une livraison SCORM et une intégration au LMS du client. La version SCORM et les données remontées ne sont pas précisées sur la source consultée.",
-          "source": "https://www.reality-academy.fr/roleplay-ia"
+          "evidence": "La page d’accueil annonce une livraison des roleplays au format SCORM 1.2 pour intégration au LMS du client. Tester avant achat la complétion, le score, les reprises, les identifiants et le reporting effectivement transmis.",
+          "source": "https://www.reality-academy.fr/"
         },
         "prix": {
           "score": 2.5,
-          "evidence": "Les montants ne sont pas publiés. La page présente trois modalités : scénarios prêts à l’emploi personnalisables, conception sur mesure avec équipe pédagogique dédiée et création autonome via Roleplay Creator. Demander un devis comparable couvrant conception, LMS, volume et accompagnement.",
-          "source": "https://www.reality-academy.fr/roleplay-ia"
+          "evidence": "Les montants ne sont pas publiés. La page d’accueil annonce un devis selon le nombre de personnes, les modalités et la personnalisation. Demander une proposition comparable couvrant conception, intégration LMS, volume d’utilisateurs ou sessions, support et accompagnement.",
+          "source": "https://www.reality-academy.fr/"
         },
         "coaching-humain": {
           "score": 2,
@@ -379,7 +382,7 @@
         },
         "references-france": {
           "score": 4.5,
-          "evidence": "La page d’accueil affiche notamment Crédit Agricole, SNCF, L’Oréal, Société Générale et MAIF parmi les organisations de référence de Reality Academy. Elle ne précise pas lesquelles utilisent Roleplay IA, le périmètre des déploiements ni leurs résultats.",
+          "evidence": "La page d’accueil affiche notamment Groupe ADP, GMF, L’Oréal, SNCF, Association Prévention MAIF, Ville de Paris, Groupe BPCE, Ministère de la Justice, Foncia, Renault et Safran parmi les références générales. Elle ne précise pas lesquelles utilisent Roleplay IA, le périmètre ni les résultats.",
           "source": "https://www.reality-academy.fr/"
         }
       },
@@ -403,6 +406,10 @@
         {
           "date": "2026-10-26",
           "note": "Tarification, accompagnement et références rendus spécifiques et sourcés ; portée du numéro d’enregistrement et de Qualiopi clarifiée ; cas feedback et recrutement inclusif ajoutés. Notes inchangées et aucun test produit réalisé."
+        },
+        {
+          "date": "2026-12-02",
+          "note": "Sources officielles relues : SCORM 1.2, modèle de devis, références générales, services IA et point de vigilance sur les rôles RGPD précisés ; cas gestion des conflits ajouté. Notes inchangées et aucun test produit réalisé."
         }
       ]
     },
