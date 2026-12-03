@@ -1,6 +1,6 @@
 {
   "category": "roleplay-ia",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "providers": [
     {
       "slug": "coachello",
@@ -1220,10 +1220,10 @@
         "ramp-up"
       ],
       "public_claims": {
-        "rgpd": "Yoodli annonce une conformité RGPD et SOC 2 Type 2. Son Trust Center liste des régions États-Unis et Europe pour Google Cloud, Azure et AWS ; sa politique de confidentialité prévoit des transferts de données européennes hors EEE. Localisation, sous-traitants et conservation doivent être fixés au contrat.",
-        "integrations": "L’éditeur annonce des intégrations LMS, CRM, HRIS, outils de collaboration, SSO et SCIM ; la documentation tarifaire ajoute MCP et les offres Enterprise peuvent intégrer les roleplays hors de la plateforme.",
+        "rgpd": "Yoodli déclare SOC 2 Type 2 et conformité RGPD, mais son FAQ situe l’hébergement principal aux États-Unis, dans plusieurs régions Google Cloud. Le Trust Center liste aussi des régions États-Unis et Europe pour certains sous-traitants. L’éditeur annonce l’exclusion des données des organisations de l’entraînement IA, des règles de conservation configurables et une suppression des données produit sous 60 jours après la fin du contrat. Région contractuelle, transferts, sous-traitants, sauvegardes et données conservées doivent être confirmés.",
+        "integrations": "La page intégrations annonce SCORM, LTI et web embed pour les LMS, ainsi que Docebo, Intellum, Flockjay, Highspot, Workday, Salesforce, Gong, Slack, Microsoft Teams, SSO, SCIM, MCP et des API. Disponibilité, version, sens des flux et données échangées dépendent du périmètre acheté.",
         "clients": "L’index officiel publie notamment des cas Snowflake, Google Cloud, RingCentral, VML et Ochsner Health. Aucun cas français nommé n’y a été identifié lors de la revue.",
-        "pricing": "Business est annoncé par siège et facturé annuellement ; Enterprise est destiné aux organisations de 5 000 salariés et plus. Les montants entreprise restent sur devis."
+        "pricing": "Les plans individuels Pro et Advanced sont affichés à 8 et 20 dollars par mois avec facturation annuelle. Business est annoncé par siège et facturé annuellement ; Enterprise vise les organisations de 5 000 salariés et plus. Les montants des offres organisation restent sur devis."
       },
       "sources": [
         "https://yoodli.ai/",
@@ -1236,41 +1236,48 @@
         "https://yoodli.ai/use-cases/onboarding-certification",
         "https://yoodli.ai/pricing",
         "https://trust.yoodli.ai/",
+        "https://trust.yoodli.ai/faq",
         "https://yoodli.ai/privacy-policy",
+        "https://yoodli.ai/platform/ai-integrations",
+        "https://support.yoodli.ai/en/articles/15346192-yoodli-language-localization-overview",
+        "https://support.yoodli.ai/en/articles/9613601-organization-settings",
+        "https://support.yoodli.ai/en/articles/11565137-how-to-build-and-customize-roleplays",
         "https://yoodli.ai/compare/yoodli-vs-hyperbound",
         "https://yoodli.ai/case-studies"
       ],
       "disclosure": "Aucun lien commercial déclaré avec Guide RH.",
       "ideal_for": "Organisations recherchant des parcours de pratique et de certification pour la vente, le management, l'onboarding ou la relation client.",
       "strengths": [
-        "Roleplays personnalisables avec personas, objectifs, contraintes de temps et situations sous pression.",
+        "Roleplays personnalisables avec contexte, personas, voix, ton, comportement, objectifs et mode multi-persona jusqu’à trois interlocuteurs annoncé.",
         "Parcours documentés pour la vente, les managers, les conversations difficiles, les entretiens de performance, l'onboarding et le support client.",
-        "Formats annoncés : texte, voix, avatar IA et vidéo ; plus de 28 langues déclarées."
+        "Formats annoncés : texte, voix, avatar IA et vidéo ; français France et Canada documentés pour la voix, la transcription, les réponses et le feedback.",
+        "Intégrations LMS documentées en SCORM, LTI et web embed."
       ],
       "limits": [
         "Les montants Business et Enterprise, les services inclus et le périmètre des intégrations restent à confirmer sur devis.",
-        "La documentation indique que l'anglais donne généralement les meilleurs résultats ; le français, le feedback et la latence doivent être validés sur un pilote."
+        "L’hébergement principal est déclaré aux États-Unis ; une mention « États-Unis, Europe » pour certains sous-traitants ne prouve pas une résidence européenne du service acheté.",
+        "Le français, les contenus administrateur, le feedback et la latence doivent être validés sur un pilote : changer la langue de pratique ne traduit pas automatiquement les contenus créés par l’organisation."
       ],
-      "pricing_public": "Business : par siège, facturé annuellement ; Enterprise : sur devis. Aucun montant entreprise affiché.",
-      "french_clients": "Aucune référence française nommée identifiée dans l'index officiel des cas clients consulté le 24 octobre 2026.",
+      "pricing_public": "Individuel : Pro 8 $/mois et Advanced 20 $/mois, facturés annuellement. Business : par siège ; Enterprise : sur devis. Aucun montant organisation affiché.",
+      "french_clients": "Aucune référence française nommée identifiée dans l’index officiel des cas clients consulté le 3 décembre 2026.",
       "tested_on": null,
-      "test_notes": "Analyse documentaire réalisée à partir des informations publiques de l’éditeur. Aucun test standardisé Guide RH n’a encore été publié pour cette solution.",
+      "test_notes": "Analyse documentaire actualisée le 3 décembre 2026 à partir des informations publiques de l’éditeur. Aucun test standardisé Guide RH n’a encore été publié pour cette solution.",
       "right_of_reply": "",
       "scores": {
         "langue-francaise": {
           "score": 3.5,
-          "evidence": "Yoodli annonce plus de 28 langues et permet de choisir la langue de pratique et du feedback. Sa documentation précise que l’anglais donne généralement les meilleurs résultats ; le français n’a pas été testé par Guide RH.",
-          "source": "https://support.yoodli.ai/en/articles/9550461-yoodli-overview"
+          "evidence": "Yoodli documente le français France et Canada pour la voix, la transcription, les réponses de l’IA et le feedback. L’interface suit la langue du navigateur, mais les contenus créés par l’administrateur ne sont pas traduits automatiquement. Le français n’a pas été testé par Guide RH.",
+          "source": "https://support.yoodli.ai/en/articles/15346192-yoodli-language-localization-overview"
         },
         "rgpd-hebergement": {
           "score": 2,
-          "evidence": "Le Trust Center annonce RGPD et SOC 2 Type 2, liste Google Cloud, Azure et AWS avec des régions États-Unis et Europe, et indique des procédures de conservation. La politique de confidentialité prévoit des transferts hors EEE. Demander les régions, durées, sous-traitants et garanties contractuelles du projet.",
-          "source": "https://trust.yoodli.ai/"
+          "evidence": "Yoodli déclare SOC 2 Type 2 et conformité RGPD, mais situe l’hébergement principal aux États-Unis sur Google Cloud. L’éditeur annonce que les données des organisations ne servent pas à l’entraînement IA, des rétentions configurables et une suppression des données produit sous 60 jours après contrat. La politique prévoit des transferts hors EEE : demander région, DPA, sous-traitants, garanties et sauvegardes.",
+          "source": "https://trust.yoodli.ai/faq"
         },
         "ai-act": {
           "score": 2.5,
-          "evidence": "Une page comparative de l’éditeur se déclare conforme à l’AI Act européen, mais ne fournit pas sur cette page d’analyse par usage, de rôle fournisseur/déployeur ni de dossier de conformité. Traiter cette mention comme une déclaration commerciale à vérifier au contrat.",
-          "source": "https://yoodli.ai/compare/yoodli-vs-hyperbound"
+          "evidence": "Le Trust Center déclare Yoodli conforme aux lois IA, dont l’AI Act, et mentionne des jeux de test internes pour la fiabilité et les biais. Il ne publie pas dans ce FAQ de qualification par usage, de répartition fournisseur-déployeur ni de dossier de conformité : vérifier ces éléments selon le déploiement.",
+          "source": "https://trust.yoodli.ai/faq"
         },
         "qualiopi-opco": {
           "score": 0.5,
@@ -1279,8 +1286,8 @@
         },
         "scenarios-personnalisables": {
           "score": 4,
-          "evidence": "La documentation décrit des scénarios, personas, objectifs, limites de temps et interventions difficiles personnalisables. Certaines fonctions de partage sont réservées aux organisations Enterprise.",
-          "source": "https://support.yoodli.ai/en/articles/9628260-customizing-practice"
+          "evidence": "Le constructeur permet de personnaliser contexte, persona, voix, ton, comportement et avatar. Yoodli documente un mode multi-persona jusqu’à trois interlocuteurs et réserve certains apports de fichiers aux comptes Enterprise.",
+          "source": "https://support.yoodli.ai/en/articles/11565137-how-to-build-and-customize-roleplays"
         },
         "voix-ou-texte": {
           "score": 4.5,
@@ -1294,12 +1301,12 @@
         },
         "integration-lms": {
           "score": 3,
-          "evidence": "L’éditeur annonce des intégrations LMS et CRM, Slack, Microsoft Teams, SSO et SCIM. Les connecteurs, versions et données échangées doivent être confirmés dans le périmètre acheté.",
-          "source": "https://yoodli.ai/platform/coach"
+          "evidence": "La page intégrations annonce SCORM, LTI et web embed pour les LMS, ainsi que Docebo, Intellum, Flockjay, Workday, Salesforce, Gong, Slack, Microsoft Teams, SSO, SCIM, MCP et des API. Confirmer versions, licences, sens des flux, identifiants, complétion, scores et données échangées.",
+          "source": "https://yoodli.ai/platform/ai-integrations"
         },
         "prix": {
           "score": 4,
-          "evidence": "Yoodli publie un modèle Business par siège, facturé annuellement, et une offre Enterprise pour les organisations de 5 000 salariés et plus. Aucun montant entreprise n’est affiché ; demander hypothèses de volume, services, intégrations et dépassements sur le devis.",
+          "evidence": "Yoodli affiche les plans individuels Pro à 8 $/mois et Advanced à 20 $/mois, facturés annuellement. Business est facturé par siège et Enterprise vise les organisations de 5 000 salariés et plus, sans montant publié. Ne pas utiliser les tarifs individuels comme estimation entreprise ; demander volume, services, intégrations et dépassements.",
           "source": "https://yoodli.ai/pricing"
         },
         "coaching-humain": {
@@ -1309,7 +1316,7 @@
         },
         "references-france": {
           "score": 1.5,
-          "evidence": "L’index officiel publie plusieurs cas clients nommés, mais aucune organisation française nommée n’y a été identifiée lors de la revue du 24 octobre 2026. Une référence européenne anonyme ne démontre pas un déploiement en France.",
+          "evidence": "L’index officiel publie plusieurs cas clients nommés, mais aucune organisation française nommée n’y a été identifiée lors de la revue du 3 décembre 2026. Des cas européens anonymes ne démontrent pas un déploiement en France.",
           "source": "https://yoodli.ai/case-studies"
         }
       },
@@ -1333,6 +1340,10 @@
         {
           "date": "2026-10-24",
           "note": "Critères génériques remplacés par des constats sourcés ; cas d’usage management, conversations difficiles, feedback, entretiens de performance, relation client et onboarding ajoutés depuis la documentation officielle. Notes inchangées et aucun test produit réalisé."
+        },
+        {
+          "date": "2026-12-03",
+          "note": "Localisation de l’hébergement principal, conservation, exclusion des données organisation de l’entraînement, langues, intégrations LMS, personnalisation et structure tarifaire actualisées depuis les sources officielles. Notes inchangées et aucun test produit réalisé."
         }
       ]
     },
