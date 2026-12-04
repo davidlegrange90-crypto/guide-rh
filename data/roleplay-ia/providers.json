@@ -1,6 +1,6 @@
 {
   "category": "roleplay-ia",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "providers": [
     {
       "slug": "coachello",
@@ -553,20 +553,23 @@
       ],
       "use_cases": [
         "equipes-commerciales",
+        "relation-client",
         "onboarding",
         "ramp-up"
       ],
       "public_claims": {
-        "rgpd": "La politique de confidentialité indique Scaleway en France, Firebase en UE et OpenAI aux États-Unis, avec SCC et/ou Data Privacy Framework pour les transferts. Cela contredit la formulation commerciale selon laquelle les données ne quittent jamais l’UE ; périmètre et garanties à clarifier contractuellement.",
-        "integrations": "Aucun protocole LMS, SSO, SCORM ou xAPI documenté sur les pages produit et CGU consultées.",
+        "rgpd": "La politique de confidentialité mise à jour le 9 novembre 2026 indique Scaleway en France, Firebase en région UE (eur3) et OpenAI aux États-Unis, avec SCC et/ou Data Privacy Framework pour les transferts. Elle déclare que les données envoyées à l’API OpenAI ne servent pas à entraîner ses modèles. Cela reste à rapprocher de la promesse commerciale selon laquelle les données ne quittent jamais l’UE et à encadrer dans le DPA.",
+        "integrations": "Une extension Chrome officielle ajoute la simulation et le score dans la messagerie LinkedIn et Sales Navigator. Aucun protocole LMS, SSO, SCORM ou xAPI n’est documenté sur les pages produit et contractuelles consultées.",
         "clients": "Trois témoignages abrégés par fonction et secteur sont publiés, sans entreprise nommée ni cas client vérifiable.",
-        "pricing": "Starter gratuit (3 simulations/mois), Pro 49 €/utilisateur/mois (10 simulations), Entreprise à partir de 99 €/utilisateur/mois avec simulations illimitées (consulté le 27 octobre 2026)."
+        "pricing": "Starter gratuit (3 simulations/mois), Pro 49 € HT/utilisateur/mois (10 simulations), Entreprise à partir de 99 € HT/utilisateur/mois avec simulations illimitées (consulté le 4 décembre 2026)."
       },
       "sources": [
         "https://www.super-sales.fr/",
         "https://www.super-sales.fr/cgu",
+        "https://www.super-sales.fr/cgv",
         "https://www.super-sales.fr/politique-confidentialite",
-        "https://www.super-sales.fr/mentions-legales"
+        "https://www.super-sales.fr/score-stcs",
+        "https://chromewebstore.google.com/detail/super-sales-for-linkedin/daohjonlbicepholgodilpkikbahhbfl"
       ],
       "disclosure": "Aucun lien commercial déclaré avec Guide RH.",
       "ideal_for": "Équipes commerciales francophones souhaitant entraîner les appels, intégrer de nouvelles recrues et suivre leur progression dans un même outil.",
@@ -576,15 +579,15 @@
         "Tarifs et quotas publics pour les trois offres."
       ],
       "limits": [
-        "Faire clarifier le parcours des données : la page commerciale annonce des données restant en Europe, tandis que la politique de confidentialité liste OpenAI aux États-Unis.",
-        "Aucune intégration LMS, SSO, SCORM ou xAPI n’est documentée publiquement ; demander une démonstration du flux cible.",
+        "Faire clarifier le parcours des données : la page commerciale annonce des données restant en Europe, tandis que la politique de confidentialité liste OpenAI aux États-Unis et une finalité d’amélioration de la plateforme et des algorithmes de scoring.",
+        "L’extension Chrome documente un flux LinkedIn/Sales Navigator, mais aucune intégration LMS, SSO, SCORM ou xAPI n’est publiée ; demander une démonstration du flux de formation cible.",
         "Les témoignages sont anonymisés et les gains annoncés ne sont pas vérifiables à partir des pages consultées.",
         "La qualité du feedback, la latence et le niveau de personnalisation doivent être validés sur un pilote avec vos propres scénarios."
       ],
-      "pricing_public": "Starter gratuit avec 3 simulations/mois ; Pro à 49 €/utilisateur/mois avec 10 simulations ; Entreprise à partir de 99 €/utilisateur/mois avec simulations illimitées (consulté le 27 octobre 2026).",
+      "pricing_public": "Starter gratuit avec 3 simulations/mois ; Pro à 49 € HT/utilisateur/mois avec 10 simulations ; Entreprise à partir de 99 € HT/utilisateur/mois avec simulations illimitées (consulté le 4 décembre 2026).",
       "french_clients": "Trois témoignages abrégés par fonction et secteur, sans entreprise nommée ni cas client vérifiable.",
       "tested_on": null,
-      "test_notes": "Analyse documentaire réalisée à partir des informations publiques de l’éditeur. Aucun test standardisé Guide RH n’a encore été publié pour cette solution.",
+      "test_notes": "Analyse documentaire mise à jour le 4 décembre 2026 à partir des pages produit, tarifaires, contractuelles, de confidentialité et de scoring, ainsi que de la fiche de l’extension Chrome publiée par l’éditeur. Aucun test standardisé Guide RH, audit de sécurité ou validation du scoring n’a été réalisé.",
       "right_of_reply": "",
       "scores": {
         "langue-francaise": {
@@ -594,7 +597,7 @@
         },
         "rgpd-hebergement": {
           "score": 4,
-          "evidence": "La politique de confidentialité liste Scaleway en France, Firebase en UE et OpenAI aux États-Unis, avec SCC et/ou Data Privacy Framework. Elle prévoit trois ans après la dernière connexion pour les données de compte et la durée du compte actif pour les simulations. Ces éléments doivent être rapprochés de l’affirmation commerciale selon laquelle les données ne quittent jamais l’UE ; Guide RH ne les a pas audités.",
+          "evidence": "La politique datée du 9 novembre 2026 liste Scaleway en France, Firebase en région UE (eur3) et OpenAI aux États-Unis, avec SCC et/ou Data Privacy Framework. Elle déclare que les données transmises à l’API OpenAI ne servent pas à entraîner ses modèles, conserve les simulations pendant la durée du compte actif et les données de compte trois ans après la dernière connexion. Demander le DPA, les rôles, les données exactes envoyées, les transferts, les sauvegardes et la suppression ; Guide RH ne les a pas audités.",
           "source": "https://www.super-sales.fr/politique-confidentialite"
         },
         "ai-act": {
@@ -619,13 +622,13 @@
         },
         "analytics-feedback": {
           "score": 4,
-          "evidence": "Scoring STCS sur 12 dimensions, transcription et conseils annoncés. Vérifier calibration et export.",
-          "source": "https://www.super-sales.fr/"
+          "evidence": "L’éditeur décrit un score STCS de 0 à 100 sur 12 dimensions, une transcription annotée et des recommandations. Il annonce une version 6.4 calibrée sur des milliers de conversations, sans publier de protocole de validation reproductible dans les pages consultées. Tester la stabilité, les désaccords humains et l’export avant d’utiliser les scores pour piloter une équipe.",
+          "source": "https://www.super-sales.fr/score-stcs"
         },
         "integration-lms": {
           "score": 2.5,
-          "evidence": "Les pages produit et CGU consultées ne documentent ni LMS, ni SSO, ni SCORM/xAPI. Demander une démonstration du lancement, du provisionnement et de la remontée des résultats dans l’environnement cible.",
-          "source": "https://www.super-sales.fr/cgu"
+          "evidence": "Une extension Chrome publiée par l’éditeur ajoute un bouton de simulation à LinkedIn et Sales Navigator, avec compte Super Sales requis. Ce flux commercial n’est pas une intégration de formation : les pages consultées ne documentent ni LMS, ni SSO, ni SCORM/xAPI. Demander une démonstration du lancement, du provisionnement et de la remontée des résultats dans l’environnement cible.",
+          "source": "https://chromewebstore.google.com/detail/super-sales-for-linkedin/daohjonlbicepholgodilpkikbahhbfl"
         },
         "prix": {
           "score": 5,
@@ -663,6 +666,10 @@
         {
           "date": "2026-10-27",
           "note": "Sous-traitants, transferts, conservation, limites contractuelles et tarifs actualisés ; contradiction sur la localisation des données signalée ; cas onboarding et ramp-up ajoutés. Notes inchangées et aucun test produit réalisé."
+        },
+        {
+          "date": "2026-12-04",
+          "note": "Politique de confidentialité du 9 novembre, finalités, conservation, non-entraînement déclaré chez OpenAI, extension LinkedIn/Sales Navigator, tarifs HT et limites de validation du STCS actualisés ; cas relation client ajouté. Notes inchangées et aucun test produit réalisé."
         }
       ]
     },
