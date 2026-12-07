@@ -1,6 +1,6 @@
 {
   "category": "roleplay-ia",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "providers": [
     {
       "slug": "coachello",
@@ -1095,10 +1095,10 @@
         "gestion-des-conflits"
       ],
       "public_claims": {
-        "rgpd": "Uptale déclare utiliser Azure OpenAI, stocker les données exclusivement en Europe, ne pas les transmettre directement à OpenAI et ne pas les utiliser pour entraîner les modèles. La page d’accueil annonce aussi une certification ISO 27001. Certificat, périmètre, sous-traitants, régions et durées restent à vérifier.",
-        "integrations": "La plateforme documente SSO, export SCORM et intégrations LMS/LXP via xAPI, LTI ou intégration personnalisée.",
+        "rgpd": "Uptale déclare Azure OpenAI privé, l’absence d’entraînement sur les données client et une certification ISO/IEC 27001:2022. Sa page IA annonce un hébergement européen, tandis que la liste légale décrit des instances client EU ou US : faire inscrire l’instance, les régions, sous-traitants, durées et sauvegardes au contrat.",
+        "integrations": "La documentation distingue SCORM 1.2/2004 connecté, LTI 1.3, xAPI vers le LRS du client et simple lien. Les données et contraintes diffèrent : score/statut/temps en SCORM, score en LTI, aucun retour par simple lien, résultats détaillés conservés dans Uptale.",
         "clients": "Le cas Monoprix décrit deux capsules de roleplay IA pour la vente, la relation client, le feedback et le coaching terrain des managers. Un cas Orange & HES décrit aussi un jeu de rôle vocal pour techniciens. Les résultats restent des déclarations publiées par Uptale.",
-        "pricing": "Les packs Factory publiés débutent à 30 k€ par an et incluent plateforme, CSM et crédits de création ; aucun tarif autonome propre au Roleplay IA n'est publié."
+        "pricing": "Les packs Factory publiés débutent désormais à 35 k€ par an. Un Roleplay sur mesure consomme 50 crédits et un slot Roleplay en self-service 10 crédits ; aucun prix autonome hors pack n’est publié."
       },
       "sources": [
         "https://www.uptale.io/fr/platform/roleplay-ai/",
@@ -1106,7 +1106,12 @@
         "https://www.uptale.io/demos-vr/?theme=education",
         "https://www.uptale.io/fr/platform/plateforme/",
         "https://www.uptale.io/en/resources/artificial-intelligence-uptale/",
+        "https://www.uptale.io/en/artificial-intelligence-uptale/",
+        "https://www.uptale.io/en/legal/subcontractors/",
+        "https://trust.uptale.io/subprocessors",
         "https://www.uptale.io/fr/platform/service-uptale-factory",
+        "https://support.uptale.io/hc/en-us/articles/37999590743965-Connect-to-your-LMS",
+        "https://support.uptale.io/hc/en-us/articles/22033748996893-Connected-SCORM",
         "https://www.uptale.io/fr/content/cas-client/monoprix-6-points-de-nps-grace-a-lia-conversationnelle/",
         "https://www.uptale.io/fr/content/cas-client/orange-hes-relation-client-maitriser-excellence-service-disc/"
       ],
@@ -1115,19 +1120,19 @@
       "strengths": [
         "Scénarios vocaux avec embranchements, intentions reconnues et client virtuel filmé ou généré par IA.",
         "Conseils en direct, transcription et rapport final fondé sur des critères personnalisés annoncés.",
-        "Déploiement multisupport et connexions LMS documentées au niveau de la plateforme.",
+        "SCORM 1.2/2004, LTI 1.3 et xAPI documentés avec données remontées et limites opérationnelles.",
         "Cas français Monoprix et Orange publiés par l’éditeur, avec des périmètres roleplay identifiables."
       ],
       "limits": [
-        "Les tarifs Factory couvrent une offre plus large ; isoler sur devis le coût du Roleplay IA, les crédits nécessaires et les fonctions incluses.",
-        "La création autonome des roleplays est encore annoncée comme bientôt disponible sur la page produit ; vérifier sa disponibilité contractuelle.",
-        "Demander le certificat ISO 27001 actuel, son périmètre et les services couverts plutôt que déduire la certification du seul libellé du site.",
+        "Les tarifs Factory couvrent une offre plus large ; isoler le coût du Roleplay IA, les crédits, les slots et les fonctions incluses.",
+        "La page Roleplay annonce encore la création autonome comme bientôt disponible, alors que la page Factory vend un slot Roleplay self-service à 10 crédits : vérifier la disponibilité et le périmètre contractuels.",
+        "La page IA déclare ISO/IEC 27001:2022 ; demander le certificat, son périmètre, l’instance EU et les services couverts.",
         "Valider sur pilote la qualité du français, la latence, les embranchements et la calibration des critères."
       ],
-      "pricing_public": "Packs Factory publiés à 30 k€, 60 k€ ou 100 k€ par an selon le volume de crédits ; prix autonome du Roleplay IA non publié.",
+      "pricing_public": "Packs Factory publiés le 7 décembre 2026 à 35 k€, 70 k€ ou 105 k€ par an pour 100, 250 ou 500 crédits. Un Roleplay sur mesure consomme 50 crédits et un slot Roleplay self-service 10 crédits ; prix autonome hors pack non publié.",
       "french_clients": "Monoprix est présenté dans un cas consacré à deux capsules d’IA conversationnelle ; Orange & HES dans un jeu de rôle vocal pour techniciens. Résultats et périmètres déclarés dans les cas Uptale, non vérifiés indépendamment par Guide RH.",
       "tested_on": null,
-      "test_notes": "Revue documentaire du 30 octobre 2026 à partir des pages officielles Roleplay IA, plateforme, Factory, démos, sécurité déclarée et cas Monoprix et Orange. Aucun test produit, audit de certification ou test standardisé Guide RH réalisé.",
+      "test_notes": "Revue documentaire du 7 décembre 2026 à partir des pages officielles Roleplay IA, IA, Factory, sous-traitants, intégrations LMS et cas clients. Aucun test produit, audit de certification ou test standardisé Guide RH réalisé.",
       "right_of_reply": "",
       "scores": {
         "langue-francaise": {
@@ -1137,8 +1142,8 @@
         },
         "rgpd-hebergement": {
           "score": 3,
-          "evidence": "Uptale déclare utiliser Azure OpenAI, stocker les données exclusivement en Europe et exclure leur utilisation pour l’entraînement des modèles. Demander les régions, sous-traitants, durées de conservation et garanties contractuelles applicables au projet.",
-          "source": "https://www.uptale.io/fr/platform/roleplay-ai/"
+          "evidence": "La page IA déclare Azure OpenAI privé, des données non utilisées pour entraîner les modèles et un hébergement européen. La liste légale prévoit pourtant une instance client EU ou US ; l’instance EU cite Azure en France, aux Pays-Bas et en Irlande, Brevo en Belgique et Zendesk en Irlande. Exiger l’instance, le DPA, les régions, durées, sauvegardes et transferts applicables.",
+          "source": "https://www.uptale.io/en/legal/subcontractors/"
         },
         "ai-act": {
           "score": 2.5,
@@ -1152,7 +1157,7 @@
         },
         "scenarios-personnalisables": {
           "score": 4,
-          "evidence": "Uptale annonce des scénarios prédéfinis avec règles, conditions, embranchements, prompts, feedbacks et critères d’évaluation configurables. La page précise que la création autonome est bientôt disponible.",
+          "evidence": "Uptale annonce règles, conditions, embranchements, prompts, feedbacks et critères configurables. La page Roleplay indique encore que l’autonomie est bientôt disponible, tandis que Factory publie un slot Roleplay self-service à 10 crédits : faire démontrer l’édition réellement accessible dans le plan acheté.",
           "source": "https://www.uptale.io/fr/platform/roleplay-ai/"
         },
         "voix-ou-texte": {
@@ -1167,12 +1172,12 @@
         },
         "integration-lms": {
           "score": 3.5,
-          "evidence": "La plateforme documente SSO, export SCORM et intégrations LMS/LXP via xAPI, LTI ou sur mesure. Le cas Monoprix indique une intégration directe au LMS ; confirmer quelles données du Roleplay IA remontent réellement.",
-          "source": "https://www.uptale.io/fr/platform/plateforme/"
+          "evidence": "SCORM 1.2/2004 connecté renvoie score, statut et temps, reste en ligne et nécessite un nouvel export après modification ; les détails restent dans Uptale et le paquet ne joue pas en VR. LTI 1.3 renvoie le score et peut lancer la VR ; xAPI alimente le LRS du client. Confirmer ces flux avec le Roleplay acheté.",
+          "source": "https://support.uptale.io/hc/en-us/articles/37999590743965-Connect-to-your-LMS"
         },
         "prix": {
           "score": 2,
-          "evidence": "La page Factory publie trois packs annuels à 30 k€, 60 k€ et 100 k€, avec plateforme, CSM et crédits. Une expérience IA Roleplay y consomme 50 crédits ; aucun tarif autonome du produit n’est publié.",
+          "evidence": "La page Factory publie trois packs annuels à 35 k€, 70 k€ et 105 k€ pour 100, 250 ou 500 crédits. Un Roleplay sur mesure consomme 50 crédits et un slot Roleplay self-service 10 crédits. Aucun tarif autonome hors pack n’est publié.",
           "source": "https://www.uptale.io/fr/platform/service-uptale-factory"
         },
         "coaching-humain": {
@@ -1206,6 +1211,10 @@
         {
           "date": "2026-10-30",
           "note": "Déclaration ISO 27001, cas vocal Orange et scénario de gestion des conflits documentés ; tous les critères sont sourcés, notes inchangées."
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Tarifs Factory, crédits Roleplay, incohérence sur le self-service, instances de données et flux SCORM/LTI/xAPI actualisés depuis les sources Uptale. Notes inchangées et aucun test produit réalisé."
         }
       ]
     },
