@@ -691,16 +691,16 @@
         "relation-client"
       ],
       "public_claims": {
-        "rgpd": "Edflex déclare un hébergement exclusivement européen sur AWS et une pseudonymisation avant traitement par les fournisseurs d’IA ; pièces contractuelles à vérifier.",
-        "integrations": "Intégrations LMS/LXP, SIRH, Teams, Slack et SSO annoncées pour la plateforme ; périmètre roleplay à confirmer.",
+        "rgpd": "La page Coach IA déclare un hébergement AWS, du chiffrement, des journaux d’activité conservés 12 mois, une pseudonymisation avant traitement IA et une purge sous 30 jours après la fin du contrat. Elle mentionne aussi une résidence US sur demande tout en affichant « Hébergement EU uniquement » : région et périmètre roleplay à confirmer contractuellement.",
+        "integrations": "Intégrations LMS/LXP et SIRH annoncées via SCORM/AICC ou API, ainsi que SSO et outils de travail ; lancement et remontée des résultats propres aux roleplays à démontrer.",
         "clients": "EDF publie un cas client mentionnant l’usage des roleplays IA Edflex.",
-        "pricing": "Les offres Prime et AI Roleplays incluent des roleplays IA ; Ultimate ajoute une équipe L&D dédiée et la création de simulations. Aucun montant public n’est affiché."
+        "pricing": "La page offres présente une formule AI Roleplays, inclut aussi une bibliothèque de roleplays dans Prime, et ajoute avec Ultimate une équipe L&D dédiée, la création de simulations et des sessions Coach IA. Aucun montant public n’est affiché."
       },
       "sources": [
         "https://www.edflex.com/roleplays",
         "https://www.edflex.com/blog/nouveautes-edflex-2026-episode-1",
         "https://www.edflex.com/integrations",
-        "https://www.edflex.com/coach-ia-formation",
+        "https://www.edflex.com/en/ai-learning-coach",
         "https://www.edflex.com/clients/edf-rationalisation-formation-digitale-et-engagement",
         "https://www.edflex.com/offres",
         "https://www.edflex.com/nos-reseaux"
@@ -710,17 +710,18 @@
       "strengths": [
         "Catalogue de scénarios et roleplays personnalisables annoncés.",
         "Feedback instantané et rapport PDF par session annoncés.",
-        "Intégrations LMS/LXP, SIRH et outils de travail documentées au niveau de la plateforme."
+        "SCORM/AICC, API, SSO et intégrations LMS/LXP ou SIRH documentés au niveau de la plateforme."
       ],
       "limits": [
         "Aucun montant public : comparer à périmètre égal les utilisateurs, sessions, création de simulations, intégrations et accompagnement.",
         "La certification Qualiopi déclarée concerne les actions de formation d’Edflex ; elle ne rend pas automatiquement une licence roleplay finançable.",
-        "Vérifier en pilote les langues, la latence, la calibration du feedback et les connecteurs réellement disponibles pour les roleplays."
+        "Vérifier en pilote les langues, la latence, la calibration du feedback et les connecteurs réellement disponibles pour les roleplays.",
+        "Les précisions de sécurité publiées visent la page Coach IA et se contredisent sur la résidence UE/US ; demander le périmètre applicable aux roleplays, le DPA, les sous-traitants, les régions et les durées."
       ],
-      "pricing_public": "Prime et AI Roleplays incluent des roleplays IA ; Ultimate ajoute une équipe L&D dédiée, la création de simulations et des classes virtuelles IA. Aucun montant public identifié le 31 octobre 2026.",
+      "pricing_public": "La page offres présente AI Roleplays comme une formule distincte, décrit aussi une bibliothèque de roleplays dans Prime, puis ajoute en Ultimate une équipe L&D dédiée, la création de simulations et des sessions Coach IA. Aucun montant public identifié le 8 décembre 2026 ; demander quels éléments sont inclus dans chaque devis.",
       "french_clients": "EDF est cité dans un cas client Edflex décrivant l’intégration de roleplays IA.",
       "tested_on": null,
-      "test_notes": "Analyse documentaire mise à jour le 31 octobre 2026 à partir des pages roleplays, offres, intégrations, sécurité, certification et cas client de l’éditeur. Aucun test standardisé Guide RH ni audit de conformité n’a été réalisé.",
+      "test_notes": "Analyse documentaire mise à jour le 8 décembre 2026 à partir des pages roleplays, offres, intégrations, Coach IA, certification et cas client de l’éditeur. Les déclarations de sécurité détaillées sont publiées sur la page Coach IA : leur application aux roleplays reste à confirmer. Aucun test standardisé Guide RH ni audit de conformité n’a été réalisé.",
       "right_of_reply": "",
       "scores": {
         "langue-francaise": {
@@ -730,13 +731,13 @@
         },
         "rgpd-hebergement": {
           "score": 3,
-          "evidence": "Edflex déclare un hébergement européen sur AWS, une pseudonymisation avant traitement et l’absence d’entraînement fournisseur. Demander DPA, sous-traitants et durées de conservation ; Guide RH n’a pas audité ces déclarations.",
-          "source": "https://www.edflex.com/coach-ia-formation"
+          "evidence": "Sur sa page Coach IA, Edflex déclare un hébergement AWS, TLS 1.2+, AES-256, des journaux d’activité conservés 12 mois, une pseudonymisation avant traitement par les fournisseurs d’IA, l’absence d’entraînement et une purge sous 30 jours après fin de contrat. La même page propose une résidence US sur demande tout en affichant « Hébergement EU uniquement ». Demander le DPA, les sous-traitants, la région retenue et la confirmation que ces règles couvrent les roleplays ; Guide RH ne les a pas auditées.",
+          "source": "https://www.edflex.com/en/ai-learning-coach"
         },
         "ai-act": {
           "score": 3,
-          "evidence": "L’éditeur qualifie ses coachs IA de « low-risk ». Cette auto-classification ne remplace pas l’analyse de l’usage prévu par l’acheteur ni la documentation contractuelle.",
-          "source": "https://www.edflex.com/coach-ia-formation"
+          "evidence": "La page Coach IA indique que les systèmes IA ont été examinés et classés au regard de l’AI Act par EY, et affiche « low-risk ». Aucun rapport n’est publié sur cette page. Cette déclaration ne remplace ni l’analyse de l’usage prévu par l’acheteur, notamment en contexte d’emploi, ni la confirmation du périmètre roleplay.",
+          "source": "https://www.edflex.com/en/ai-learning-coach"
         },
         "qualiopi-opco": {
           "score": 3,
@@ -760,17 +761,17 @@
         },
         "integration-lms": {
           "score": 4.5,
-          "evidence": "La plateforme liste des intégrations LMS/LXP, SIRH, Teams, Slack et SSO. Demander une démonstration du lancement des roleplays et de la remontée des résultats dans le système cible.",
-          "source": "https://www.edflex.com/integrations"
+          "evidence": "La page offres annonce des connexions LMS/LXP et SIRH via SCORM/AICC ou API ; la page intégrations décrit aussi SSO et plusieurs connecteurs nommés. Demander une démonstration du lancement, de l’identité, de la complétion et de la remontée des résultats propres aux roleplays dans le système cible.",
+          "source": "https://www.edflex.com/offres"
         },
         "prix": {
           "score": 2.5,
-          "evidence": "Les offres Prime et AI Roleplays incluent des roleplays IA ; Ultimate ajoute une équipe L&D dédiée, la création de simulations et des classes virtuelles IA. Aucun montant n’est affiché. Demander un devis séparant utilisateurs, sessions, création, connecteurs et accompagnement.",
+          "evidence": "La page offres présente AI Roleplays comme une formule distincte, tout en indiquant que Prime comprend des Roleplays IA et qu’Ultimate ajoute une équipe L&D dédiée, la création de simulations et des sessions Coach IA. Aucun montant n’est affiché. Demander un devis séparant utilisateurs, sessions, bibliothèque, création, connecteurs, Coach IA et accompagnement.",
           "source": "https://www.edflex.com/offres"
         },
         "coaching-humain": {
           "score": 1.5,
-          "evidence": "Edflex décrit du feedback IA, un support expert, une équipe L&D dédiée en Ultimate et des classes virtuelles avec instructeur IA. Ces services ne documentent pas des séances individuelles avec un coach humain pour les apprenants ; faire préciser l’accompagnement inclus.",
+          "evidence": "Prime décrit l’appui d’un expert, Ultimate une équipe L&D dédiée, et les sessions individuelles incluses sont présentées comme du Coach IA. Ces services ne documentent pas des séances individuelles avec un coach humain pour les apprenants ; faire préciser l’accompagnement humain inclus.",
           "source": "https://www.edflex.com/offres"
         },
         "references-france": {
@@ -799,6 +800,10 @@
         {
           "date": "2026-10-31",
           "note": "Certification Qualiopi, structure des offres, tarification et accompagnement humain clarifiés depuis les pages officielles ; notes inchangées et aucun test produit réalisé."
+        },
+        {
+          "date": "2026-12-08",
+          "note": "Résidence et conservation des données du Coach IA, incohérence UE/US, flux SCORM/AICC/API et périmètre des offres documentés ; application aux roleplays laissée à confirmer. Notes inchangées et aucun test produit réalisé."
         }
       ]
     },
