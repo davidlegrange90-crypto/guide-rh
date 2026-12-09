@@ -1396,8 +1396,8 @@
         "onboarding"
       ],
       "public_claims": {
-        "rgpd": "La notice du 1er mars 2026 indique un hébergement aux États-Unis et des transferts possibles vers d’autres pays. Un accord Enterprise, dont le DPA, peut régir les données client à la place de cette notice générale.",
-        "integrations": "Mursion documente SCORM 1.2/2004, remontée des complétions, SAML 2.0, OAuth 2.0/OIDC, création de comptes au premier accès et liens directs vers les scénarios.",
+        "rgpd": "La notice du 1er mars 2026 indique un hébergement aux États-Unis et des transferts possibles. Les conditions prévoient l’enregistrement audio/vidéo des simulations sauf désactivation, puis jusqu’à 30 jours d’accès aux données après la fin du contrat avant suppression possible. L’accord Enterprise et son DPA peuvent fixer d’autres règles.",
+        "integrations": "Mursion documente SCORM 1.2 et 2004 (3e édition), complétion LMS, résultat Pass/Fail optionnel pour les simulations IA, SAML 2.0, OAuth 2.0/OIDC, provisioning JIT et liens directs. La transmission de performance individuelle doit être couverte par l’accord de confidentialité.",
         "clients": "Le site publie des cas Best Western, Ericsson et H&R Block. Ce sont des références et résultats présentés par l’éditeur, pas une validation indépendante ni une preuve de déploiement en France.",
         "pricing": "Les conditions publiques décrivent un abonnement SaaS, généralement annuel, dont licences et services sont précisés dans un SOW. Aucun montant public n’est affiché."
       },
@@ -1406,6 +1406,7 @@
         "https://www.mursion.com/platform/coaching/",
         "https://www.mursion.com/platform/enterprise/",
         "https://www.mursion.com/platform/enterprise/integrations/",
+        "https://support.mursion.com/knowledge/integrating-with-your-lms",
         "https://www.mursion.com/privacynotice/",
         "https://www.mursion.com/ai-commitment/",
         "https://www.mursion.com/order-terms/",
@@ -1420,20 +1421,21 @@
       "ideal_for": "Organisations voulant distinguer pratique autonome avec IA, simulations animées par un professionnel et coaching individuel dans un parcours.",
       "strengths": [
         "Deux modalités documentées : avatars IA ou avatars animés par un Simulation Specialist.",
-        "Scénarios adaptés au contexte de l’organisation, réflexion guidée et suivi par cohortes.",
-        "SCORM, SSO, liens directs et coaching individuel documentés."
+        "Boucle de préparation, répétition, réflexion guidée et suivi individuel ou par cohortes annoncée.",
+        "SCORM 1.2/2004, SSO, provisioning JIT, liens directs et coaching individuel documentés."
       ],
       "limits": [
         "Confirmer le français disponible pour chaque modalité : une traduction des conditions ne prouve pas la disponibilité d’un avatar IA ou d’un coach francophone.",
         "La notice générale annonce un hébergement américain ; vérifier DPA, transferts, sous-traitants, rétention et configuration de chaque offre.",
         "Les simulations humaines ont des horaires distincts du service IA 24/7 ; vérifier créneaux en France, réservation et coûts.",
         "Valider les prérequis navigateur, webcam, microphone et réseau sur les postes réels avant le pilote.",
+        "Les conditions prévoient l’enregistrement audio et vidéo par défaut sauf désactivation par le client ou l’utilisateur ; cadrer finalité, information, accès, durée, désactivation et suppression dans le DPA et le paramétrage.",
         "Aucune référence française détaillée ni preuve publique Qualiopi/OPCO n’a été identifiée ; demander les pièces applicables au projet français."
       ],
       "pricing_public": "Abonnement SaaS et services décrits dans un Statement of Work, généralement pour un an sauf stipulation différente. Aucun barème chiffré identifié le 1er novembre 2026.",
       "french_clients": "Aucune référence française clairement documentée dans les sources consultées.",
       "tested_on": null,
-      "test_notes": "Analyse documentaire mise à jour le 1er novembre 2026 à partir des pages officielles produit, coaching, intégrations, confidentialité, conditions commerciales, support et cas clients. Aucun test produit, benchmark comparatif ni audit de conformité Guide RH réalisé.",
+      "test_notes": "Analyse documentaire mise à jour le 9 décembre 2026 à partir des pages officielles simulations, enterprise, coaching, intégrations, confidentialité, conditions commerciales, support et cas clients. Aucun test produit, benchmark comparatif ni audit de conformité Guide RH réalisé.",
       "right_of_reply": "",
       "scores": {
         "langue-francaise": {
@@ -1443,8 +1445,8 @@
         },
         "rgpd-hebergement": {
           "score": 2,
-          "evidence": "La notice du 1er mars 2026 annonce des services hébergés aux États-Unis et des transferts possibles ; elle distingue le contrat Enterprise/DPA de la notice générale. Vérifier les garanties applicables au client français.",
-          "source": "https://www.mursion.com/privacynotice/"
+          "evidence": "La notice générale du 1er mars 2026 annonce un hébergement aux États-Unis et des transferts possibles, sous réserve de l’accord Enterprise/DPA. Les conditions indiquent que chaque simulation est enregistrée en audio et vidéo sauf désactivation par le client ou l’utilisateur, que ces fichiers sont des données client, et que les données restent récupérables jusqu’à 30 jours après la fin du contrat avant suppression possible. Vérifier DPA, régions, sous-traitants, finalités, accès, durées par type de donnée, mécanisme de désactivation et suppression effective.",
+          "source": "https://www.mursion.com/order-terms/"
         },
         "ai-act": {
           "score": 2.5,
@@ -1468,13 +1470,13 @@
         },
         "analytics-feedback": {
           "score": 4,
-          "evidence": "La plateforme annonce réflexion guidée après simulation, suivi individuel, tableaux de bord et reporting par cohorte. Le détail du scoring, les exports et leur calibration avec des évaluateurs humains restent à tester.",
+          "evidence": "La plateforme annonce une préparation guidée, des répétitions illimitées, une réflexion structurée après la simulation, un historique de progression, des tableaux de bord individuels et du reporting agrégé par cohorte. Le détail du scoring, les droits d’accès, les exports et la calibration avec des évaluateurs humains restent à tester.",
           "source": "https://www.mursion.com/platform/enterprise/"
         },
         "integration-lms": {
           "score": 3,
-          "evidence": "SCORM 1.2/2004, remontée des complétions, SAML 2.0, OAuth 2.0/OIDC et provisioning au premier accès sont documentés. Un lien direct ne prouve pas à lui seul la remontée de scores ; tester les données réellement transmises.",
-          "source": "https://www.mursion.com/platform/enterprise/integrations/"
+          "evidence": "Mursion documente SCORM 1.2 et 2004 (3e édition). Les deux modalités remontent la complétion ; pour l’IA, un Pass/Fail fondé sur « Goal Achieved » peut aussi être transmis si l’accord de confidentialité couvre la performance individuelle. SCORM 1.2 combine complétion et résultat dans un statut ; SCORM 2004 peut les séparer. L’identité provient d’abord du Student/Learner ID, puis éventuellement d’un identifiant dérivé. Tester version, statuts, identifiants, réinscriptions, suppression et données réellement reçues par le LMS.",
+          "source": "https://support.mursion.com/knowledge/integrating-with-your-lms"
         },
         "prix": {
           "score": 2,
@@ -1512,6 +1514,10 @@
         {
           "date": "2026-11-01",
           "note": "Modèle contractuel, prix non publié, périmètre France et usages onboarding/commerciaux documentés depuis les sources officielles ; notes inchangées et aucun test produit réalisé."
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Enregistrement audio/vidéo, accès post-contrat, flux SCORM de complétion/résultat et boucle de progression documentés ; notes inchangées et aucun test produit réalisé."
         }
       ]
     },
