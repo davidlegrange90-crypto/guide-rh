@@ -431,34 +431,38 @@
         "onboarding"
       ],
       "public_claims": {
-        "rgpd": "Hébergement France et absence de réutilisation pour entraîner les modèles déclarés ; documents de sécurité à demander.",
+        "rgpd": "Practicio déclare un hébergement en France et l’absence de réutilisation des données pour entraîner les modèles. La politique applicative liste notamment identité, activité, transcriptions et enregistrements vocaux ; elle annonce trois mois après clôture avant anonymisation pour les données d’activité. Le contrat, le PAS, le PIA, les sous-traitants et les durées exactes restent à vérifier.",
         "integrations": "SCORM et SSO annoncés dans la formule Entreprise.",
         "clients": "La page clients déclare 31 organisations et cite notamment AP-HP, RATP Dev, Galeries Lafayette, Groupama, AFP, Crédit Agricole et des ministères. Guide RH n’a pas confirmé ces références auprès des organisations.",
-        "pricing": "Pilote mensuel jusqu’à 20 personnes avec prix fixe par utilisateur ; Entreprise annuelle avec pack de simulations et prix dégressif par utilisateur. Aucun montant public affiché (consulté le 3 novembre 2026)."
+        "pricing": "Pilote mensuel jusqu’à 20 personnes avec prix fixe par utilisateur ; Entreprise annuelle avec pack de simulations et prix dégressif par utilisateur. Aucun montant public affiché (consulté le 9 décembre 2026)."
       },
       "sources": [
         "https://www.practicio.ai/",
         "https://www.practicio.ai/plateforme",
         "https://www.practicio.ai/tarifs",
         "https://www.practicio.ai/securite-des-donnees",
+        "https://www.practicio.ai/privacy-policy",
+        "https://www.practicio.ai/confidentialite",
         "https://www.practicio.ai/clients"
       ],
       "disclosure": "Aucun lien commercial déclaré avec Guide RH.",
       "ideal_for": "Organisations recherchant une solution centrée sur la prise de poste des managers, le feedback, les conversations difficiles, la gestion des conflits et les entretiens annuels.",
       "strengths": [
         "Simulations orales et retours par compétence annoncés.",
-        "SCORM et SSO annoncés en formule Entreprise."
+        "SCORM et SSO annoncés en formule Entreprise.",
+        "Catégories de données applicatives, durées après clôture et sous-traitants techniques publiquement documentés."
       ],
       "limits": [
         "Chiffrer les simulations incluses, le sur-mesure et les options d’accompagnement dans le devis.",
         "La page d’offres ne documente ni certificat Qualiopi ni financement OPCO ; vérifier l’organisme porteur, la prestation éligible et l’accord du financeur.",
         "L’accompagnement au lancement est inclus et des ateliers sont optionnels, mais cela ne démontre pas un coaching individuel humain fourni aux apprenants.",
+        "La politique applicative date du 18 mars 2025 : confirmer dans le contrat et le DPA les durées actuelles, l’anonymisation, les sauvegardes, les transferts et la suppression des données de support.",
         "La qualité du feedback, la latence et le niveau de personnalisation doivent être validés sur un pilote avec vos propres scénarios."
       ],
-      "pricing_public": "Pilote mensuel jusqu’à 20 personnes avec prix fixe par utilisateur ; Entreprise annuelle avec pack de simulations et prix dégressif par utilisateur. Aucun montant public affiché. Relevé le 3 novembre 2026.",
+      "pricing_public": "Pilote mensuel jusqu’à 20 personnes avec prix fixe par utilisateur ; Entreprise annuelle avec pack de simulations et prix dégressif par utilisateur. Aucun montant public affiché. Relevé le 9 décembre 2026.",
       "french_clients": "La page clients déclare 31 organisations et cite notamment AP-HP, RATP Dev, Galeries Lafayette, Groupama, AFP, Crédit Agricole, Ministère de l’Intérieur et Ministère des Armées. Références non confirmées directement par Guide RH.",
       "tested_on": null,
-      "test_notes": "Analyse documentaire mise à jour le 3 novembre 2026 à partir des pages plateforme, offres, sécurité et clients publiées par Practicio. Aucun test standardisé Guide RH, audit de sécurité ou validation de résultat client n’a été réalisé.",
+      "test_notes": "Analyse documentaire mise à jour le 9 décembre 2026 à partir des pages plateforme, offres, sécurité, politiques de confidentialité et clients publiées par Practicio. Aucun test standardisé Guide RH, audit de sécurité, contrôle contractuel ou validation de résultat client n’a été réalisé.",
       "right_of_reply": "",
       "scores": {
         "langue-francaise": {
@@ -468,8 +472,8 @@
         },
         "rgpd-hebergement": {
           "score": 3,
-          "evidence": "L’éditeur déclare AWS Paris/Azure France Central et aucune réutilisation pour entraîner les modèles. Demander le PAS, le PIA et les sous-traitants ; Guide RH ne les a pas audités.",
-          "source": "https://www.practicio.ai/securite-des-donnees"
+          "evidence": "Practicio déclare AWS Paris/Azure France Central et aucune réutilisation pour entraîner les modèles. La politique applicative liste identité, activité, transcriptions et enregistrements vocaux ; elle annonce conservation pendant le compte puis trois mois avant anonymisation pour l’activité, et nomme AWS, Azure, Zendesk, Retool et Sentry. Cette politique date du 18 mars 2025 : demander le contrat/DPA, le PAS, le PIA, la liste à jour des sous-traitants, les transferts, sauvegardes et modalités de suppression.",
+          "source": "https://www.practicio.ai/privacy-policy"
         },
         "ai-act": {
           "score": 3,
@@ -537,6 +541,10 @@
         {
           "date": "2026-11-03",
           "note": "Ajout de la prise de poste managériale, des limites Qualiopi/OPCO et de la page clients ; notes inchangées, aucun test produit."
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Documentation des enregistrements vocaux, transcriptions, sous-traitants et durées après clôture depuis les politiques officielles ; prix publics revérifiés, notes inchangées et aucun test produit."
         }
       ]
     },
