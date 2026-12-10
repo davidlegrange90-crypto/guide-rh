@@ -839,7 +839,7 @@
       ],
       "public_claims": {
         "rgpd": "MeltingSpot déclare un hébergement des données dans l’Union européenne, un chiffrement au repos et en transit, une conformité RGPD et un DPA disponible. Les régions, sous-traitants et durées restent à confirmer contractuellement.",
-        "integrations": "Le Roleplay peut être diffusé dans les outils métier par le Learning Agent. MeltingSpot annonce une connexion au LMS et des remontées vers le CRM ou les plateformes analytics, sans protocole technique propre au Roleplay détaillé.",
+        "integrations": "Le Roleplay peut être diffusé dans les outils métier par le Learning Agent. L’API publique permet d’affecter des membres à un roleplay et de lire leurs sessions, statuts, modalité, durée et score global. Elle expose aussi des événements de début et de fin de roleplay. Ces endpoints ne démontrent pas un flux SCORM, xAPI ou LTI avec un LMS.",
         "clients": "La page Roleplay affiche notamment Bpifrance, Nestlé, Engel & Völkers et Hilti, sans préciser pour chaque logo le produit, le périmètre ou les résultats.",
         "pricing": "La page générale affiche un plan SaaS à partir de 1,50 € par utilisateur actif mensuel. Le plan Corporate, qui couvre les Learning Agents dans les outils métier, reste sur devis selon volume, intégrations et sécurité ; aucun prix propre au Roleplay n’est isolé."
       },
@@ -851,26 +851,31 @@
         "https://meltingspot.io/fr/blog/roleplay-ia-formation",
         "https://meltingspot.io/fr/blog/roleplay-onboarding-nouveaux-arrivants",
         "https://meltingspot.io/en/blog/manager-training-roleplay",
-        "https://meltingspot.io/en/blog/best-ai-roleplay-training-software"
+        "https://meltingspot.io/en/blog/best-ai-roleplay-training-software",
+        "https://help-api.meltingspot.io/operation/operation-inviteroleplayparticipants",
+        "https://help-api.meltingspot.io/operation/operation-listroleplayparticipantsessions",
+        "https://help-api.meltingspot.io/operation/operation-listactivities"
       ],
       "disclosure": "Aucun lien commercial déclaré avec Guide RH.",
       "ideal_for": "Organisations qui veulent créer rapidement des simulations multiformat et les proposer directement dans les logiciels de travail, notamment aux managers, équipes commerciales, support et nouveaux arrivants.",
       "strengths": [
         "Génération de scénarios depuis une consigne, avec texte, audio ou vidéo annoncés.",
         "Évaluation automatique et feedback immédiat après chaque session annoncés.",
-        "Diffusion contextuelle dans les outils métier via le Learning Agent annoncée."
+        "Diffusion contextuelle dans les outils métier via le Learning Agent annoncée.",
+        "API publique documentée pour affecter des membres et suivre les sessions de roleplay."
       ],
       "limits": [
         "Le tarif public à partir de 1,50 € concerne le plan SaaS général, pas un prix isolé du Roleplay ou du plan Corporate ; demander utilisateurs actifs, crédits IA, dépassements, intégrations et accompagnement.",
         "La page tarifaire décrit un logiciel et des services d’implémentation, mais ne documente ni certificat Qualiopi ni financement OPCO.",
         "Melty est un agent IA ; le Customer Success et l’onboarding sur mesure ne démontrent pas un coaching humain individuel inclus pour les apprenants.",
-        "Les pages consultées ne documentent pas SCORM, xAPI, LTI, SSO ou SCIM pour le Roleplay ; vérifier les flux LMS et les exports.",
+        "L’API Roleplay expose des identifiants de membre, l’activité, la durée et un score global : définir les droits d’accès, la finalité, les exports, la suppression et les données qui doivent ou non remonter au LMS.",
+        "Les pages consultées ne documentent pas SCORM, xAPI ou LTI pour le Roleplay ; une API disponible ne prouve pas un connecteur LMS prêt à l’emploi.",
         "Valider sur pilote la qualité du français, la latence, les critères d’évaluation et la stabilité des personnages."
       ],
-      "pricing_public": "Plan SaaS général à partir de 1,50 € par utilisateur actif mensuel, avec crédits IA annoncés comme inclus. Plan Corporate sur devis selon volume, intégrations et sécurité. Aucun prix propre au Roleplay n’est isolé. Relevé le 4 novembre 2026.",
+      "pricing_public": "Plan SaaS général à partir de 1,50 € par utilisateur actif mensuel, avec crédits IA annoncés comme inclus. Plan Corporate sur devis selon volume, intégrations et sécurité. Aucun prix propre au Roleplay n’est isolé. Relevé le 10 décembre 2026.",
       "french_clients": "Bpifrance figure parmi les logos de la page Roleplay, mais aucun cas client français détaillant un déploiement de ce produit n’a été identifié.",
       "tested_on": null,
-      "test_notes": "Analyse documentaire mise à jour le 4 novembre 2026 à partir des pages Roleplay, tarification, devis, sécurité et contenus de l’éditeur. Aucun test standardisé Guide RH, audit de conformité ou validation de résultat client n’a été réalisé.",
+      "test_notes": "Analyse documentaire mise à jour le 10 décembre 2026 à partir des pages Roleplay et tarification ainsi que de la documentation API officielle. Aucun test standardisé Guide RH, audit de conformité ou validation de résultat client n’a été réalisé.",
       "right_of_reply": "",
       "scores": {
         "langue-francaise": {
@@ -905,13 +910,13 @@
         },
         "analytics-feedback": {
           "score": 3,
-          "evidence": "Chaque session est annoncée comme évaluée automatiquement avec feedback immédiat, suivi de la progression et axes d’amélioration. Demander la grille, les exports, l’historique et les vues managers.",
-          "source": "https://meltingspot.io/en/products/roleplay"
+          "evidence": "L’API de sessions documente les dates de création, début et fin, la durée, la modalité, des statuts détaillés et, pour une session achevée avec compétence notée, un score global compris entre 0 et 1. Cela documente des données disponibles, pas la qualité de l’évaluation ; demander grille, feedback, historique, droits et exports.",
+          "source": "https://help-api.meltingspot.io/operation/operation-listroleplayparticipantsessions"
         },
         "integration-lms": {
           "score": 2.5,
-          "evidence": "MeltingSpot annonce une connexion au LMS, une diffusion dans les outils métier et des remontées vers CRM ou analytics. Les pages consultées ne précisent pas SCORM, xAPI, LTI, SSO ou SCIM pour le Roleplay.",
-          "source": "https://meltingspot.io/fr"
+          "evidence": "L’API publique documente l’affectation en masse de membres à un roleplay, la lecture des sessions d’un participant et des événements RoleplayStarted/RoleplayCompleted. Elle ne documente pas à elle seule un flux SCORM, xAPI ou LTI : faire démontrer identités, inscriptions, lancement, reprise, statuts, score, erreurs et suppression de bout en bout.",
+          "source": "https://help-api.meltingspot.io/operation/operation-inviteroleplayparticipants"
         },
         "prix": {
           "score": 2.5,
@@ -949,6 +954,10 @@
         {
           "date": "2026-11-04",
           "note": "Distinction du prix SaaS et du devis Corporate/Roleplay, documentation des limites Qualiopi/OPCO et du support humain ; notes inchangées."
+        },
+        {
+          "date": "2026-12-10",
+          "note": "Affectation des participants, suivi des sessions, statuts, durée, score global et événements Roleplay documentés depuis l’API officielle ; limites LMS et gouvernance précisées. Notes inchangées et aucun test produit réalisé."
         }
       ]
     },
