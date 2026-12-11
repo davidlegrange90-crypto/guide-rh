@@ -1704,8 +1704,8 @@
         "relation-client"
       ],
       "public_claims": {
-        "rgpd": "Hyperbound publie un DPA, distingue ses rôles de responsable et sous-traitant, et déclare recourir aux clauses contractuelles types et au Data Privacy Framework pour certains transferts. Son Trust Center affiche SOC 2 Type II, ISO 27001:2022 et quatre sous-traitants d’infrastructure localisés aux États-Unis. La résidence UE est une option commerciale : demander une cartographie par service, le DPA signé, la liste à jour des sous-traitants et les garanties de transfert.",
-        "integrations": "Le catalogue distingue CRM, LMS, enregistreurs d’appels, SAML/SSO et communication. Il cite notamment Salesforce, HubSpot, 360Learning, Cornerstone, Workramp, Entra, Okta et Teams.",
+        "rgpd": "Hyperbound publie un DPA et déclare que ses serveurs sont tous aux États-Unis, que les données client ne servent pas à l’entraînement et que les données stockées sont chiffrées au repos. Son registre public liste de nombreux sous-traitants aux États-Unis, tandis que la résidence UE figure comme option commerciale : demander le périmètre exact de cette option, la cartographie par service, le DPA, les transferts et la conservation.",
+        "integrations": "Hyperbound documente l’export de roleplays en paquets SCORM 1.2 ou 2004. Le lancement reste connecté à Hyperbound dans une iframe après autorisation du domaine LMS ; complétion, réussite et scores remontent au LMS. SAML 2.0 et SCIM optionnel sont documentés pour Okta et Entra, en plus du catalogue CRM, LMS, enregistreurs et outils de communication.",
         "clients": "Hyperbound publie plusieurs cas internationaux, dont Vanta, JumpCloud et Klaviyo. Ils restent des publications de l’éditeur, sans vérification indépendante des résultats par Guide RH ; aucune référence française détaillée n’a été identifiée dans la bibliothèque consultée.",
         "pricing": "La page distingue Free, Practice et Perform. Facturation par utilisateur, remises de volume et économies pluriannuelles sont annoncées, sans montant public ; options complémentaires et périmètre à chiffrer."
       },
@@ -1721,26 +1721,32 @@
         "https://www.hyperbound.ai/privacy-policy",
         "https://security.hyperbound.ai/",
         "https://www.hyperbound.ai/pricing-b",
-        "https://www.hyperbound.ai/case-studies"
+        "https://www.hyperbound.ai/case-studies",
+        "https://support.hyperbound.ai/articles/1325850413-how-to-add-ai-roleplays-to-lms-using-scorm",
+        "https://support.hyperbound.ai/articles/5515983024-set-up-okta-sso-and-optional-scim-for-hyperbound",
+        "https://support.hyperbound.ai/articles/8596327229-set-up-microsoft-entra-id-sso-and-optional-scim-for-hyperbound",
+        "https://security.hyperbound.ai/faq",
+        "https://security.hyperbound.ai/subprocessors"
       ],
       "disclosure": "Aucun lien commercial déclaré avec Guide RH.",
       "ideal_for": "Équipes commerciales souhaitant relier entraînement, certification interne et analyse des appels réels, avec licences, gouvernance des scores et flux de données à préciser.",
       "strengths": [
         "Français et français canadien explicitement annoncés.",
         "Personas, objections et scorecards adaptés au processus commercial, avec scénarios multi-interlocuteurs.",
-        "Catalogue d’intégrations et séparation des offres Practice/Perform publiquement documentés."
+        "Export SCORM 1.2/2004 et cycle SAML 2.0/SCIM documentés avec leurs principales conditions techniques."
       ],
       "limits": [
-        "La résidence UE est listée comme option complémentaire, tandis que le Trust Center affiche des sous-traitants d’infrastructure aux États-Unis ; cartographier chaque service, transfert et mécanisme contractuel.",
+        "Le Trust Center déclare tous les serveurs aux États-Unis et liste de nombreux sous-traitants américains, tandis que la résidence UE est une option commerciale ; obtenir son périmètre exact, les exceptions, les transferts, sauvegardes et durées.",
         "La politique de confidentialité nomme plusieurs fournisseurs d’IA, mais ne documente pas une conformité AI Act, l’explicabilité des scores ou des règles d’usage RH : cadrer ces points avant déploiement.",
-        "Confirmer versions et flux de l’intégration LMS : le catalogue ne précise pas à lui seul SCORM, LTI ou les données remontées.",
+        "Le paquet SCORM affiche un roleplay vivant dans une iframe et se reconnecte à Hyperbound : faire tester la liste blanche du domaine, les politiques de cookies/iframe, les navigateurs, l’indisponibilité réseau, la reprise et les erreurs.",
+        "Avec SSO, un utilisateur assigné est ajouté à l’espace et compte dans les licences lors de sa première connexion ; cadrer les groupes, le provisionnement SCIM, la désactivation et la réattribution des sièges.",
         "Aucun prix chiffré public identifié ; demander licences, volumes, options, intégration et durée d’engagement.",
         "Qualité du français, stabilité des scores et pertinence du feedback à valider par un pilote. Le cas Vanta ne prouve pas un effet généralisable."
       ],
-      "pricing_public": "Free avec roleplays préconstruits ; Practice et Perform au prix personnalisé par utilisateur, sans montant affiché. Remises de volume et économies pluriannuelles sont annoncées sans taux public. Résidence UE, API d’export et services d’implémentation figurent parmi les options complémentaires. Relevé le 2 novembre 2026.",
+      "pricing_public": "Free avec roleplays préconstruits ; Practice et Perform au prix personnalisé par utilisateur, sans montant affiché. Remises de volume et économies pluriannuelles sont annoncées sans taux public. Résidence UE, API d’export et services d’implémentation figurent parmi les options complémentaires. Relevé le 11 décembre 2026.",
       "french_clients": "Aucune référence française détaillée identifiée dans la bibliothèque publique de cas consultée le 2 novembre 2026 ; cela ne prouve pas l’absence de clients en France.",
       "tested_on": null,
-      "test_notes": "Analyse documentaire mise à jour le 2 novembre 2026 à partir des pages produit, offres, intégrations, cas clients, politique de confidentialité et Trust Center publiés par Hyperbound. Aucun test produit, audit de sécurité, contrôle de certification ou validation de conformité Guide RH réalisé.",
+      "test_notes": "Analyse documentaire mise à jour le 11 décembre 2026 à partir des pages produit, offres et intégrations, de la documentation SCORM/SSO/SCIM et du Trust Center publiés par Hyperbound. Aucun test produit, audit de sécurité, contrôle de certification ou validation de conformité Guide RH réalisé.",
       "right_of_reply": "",
       "scores": {
         "langue-francaise": {
@@ -1750,8 +1756,8 @@
         },
         "rgpd-hebergement": {
           "score": 2,
-          "evidence": "La politique de confidentialité distingue les rôles de responsable et sous-traitant, renvoie au DPA et déclare des SCC et le Data Privacy Framework pour certains transferts. Le Trust Center affiche SOC 2 Type II, ISO 27001:2022 et des sous-traitants d’infrastructure aux États-Unis. L’option de résidence UE ne suffit pas à établir le lieu de tous les traitements : demander la cartographie, le DPA et les garanties applicables.",
-          "source": "https://www.hyperbound.ai/privacy-policy"
+          "evidence": "Le Trust Center déclare que tous les serveurs Hyperbound sont aux États-Unis, que les données client ne servent pas à l’entraînement et que les données stockées sont chiffrées au repos. Le registre public liste de nombreux sous-traitants aux États-Unis. La résidence UE reste une option commerciale dont le périmètre ne ressort pas de ces pages : demander DPA, services couverts, exceptions, transferts, sauvegardes et durées.",
+          "source": "https://security.hyperbound.ai/faq"
         },
         "ai-act": {
           "score": 2.5,
@@ -1780,8 +1786,8 @@
         },
         "integration-lms": {
           "score": 3.5,
-          "evidence": "Le catalogue cite 360Learning, Cornerstone et Workramp, avec des catégories séparées CRM, SSO et communication. Versions, remontée de scores et flux exacts ne sont pas établis par cette liste.",
-          "source": "https://www.hyperbound.ai/integrations"
+          "evidence": "La documentation du 3 décembre 2026 décrit un export SCORM 1.2 ou 2004, un seuil de réussite configurable et la remontée de la complétion, de la réussite et des scores. Le roleplay reste en ligne dans une iframe connectée à Hyperbound, après autorisation du domaine LMS, avec des limites possibles selon le navigateur et l’affichage. Tester lancement, reprise, erreurs et données exactes de bout en bout.",
+          "source": "https://support.hyperbound.ai/articles/1325850413-how-to-add-ai-roleplays-to-lms-using-scorm"
         },
         "prix": {
           "score": 2.5,
@@ -1819,6 +1825,10 @@
         {
           "date": "2026-11-02",
           "note": "Ajout des sources confidentialité, sécurité, financement et références ; cartographie des transferts et gouvernance des scores à vérifier, notes inchangées."
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Flux SCORM 1.2/2004, contraintes iframe et connexion, remontées LMS, SAML 2.0/SCIM et localisation déclarée des serveurs documentés ; notes inchangées et aucun test produit réalisé."
         }
       ]
     },
