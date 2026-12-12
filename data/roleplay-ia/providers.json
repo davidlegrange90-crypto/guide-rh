@@ -1857,10 +1857,10 @@
         "ramp-up"
       ],
       "public_claims": {
-        "rgpd": "Exec déclare un chiffrement au repos et en transit, une isolation logique, des durées de conservation configurables et des certifications SOC 2 Type II et SOC 3. La page publique ne précise pas la localisation d’hébergement ni le périmètre RGPD applicable à un client français.",
-        "integrations": "L’éditeur documente LTI 1.3 pour lancer les roleplays depuis un LMS. La page tarifaire réserve aussi l’API, SSO/SCIM, les intégrations d’enregistreurs d’appels et les intégrations sur mesure à certains forfaits.",
+        "rgpd": "Exec déclare un chiffrement au repos et en transit, une isolation logique, une conservation configurable pour les contenus actifs, 30 jours pour les contenus supprimés et des certifications SOC 2 Type II et SOC 3. La même page dit à la fois que les données client ne servent jamais à l’entraînement et, dans sa FAQ, qu’elles ne servent pas à entraîner les modèles sauf accord explicite : le contrat doit lever cette ambiguïté. La page publique ne précise pas la localisation d’hébergement ni le périmètre RGPD applicable à un client français.",
+        "integrations": "L’éditeur documente LTI 1.3 pour lancer les roleplays depuis un LMS, une API REST Enterprise et un serveur MCP inclus dans tous les forfaits. Pour MCP, chaque utilisateur s’authentifie avec son compte Exec, l’assistant reprend ses droits et affiche le résultat avant publication. La conservation par l’assistant, ses propres connecteurs et journaux restent à cadrer séparément.",
         "clients": "La page de démonstration publie des témoignages de Private Health Management, Linear et Paramount. Aucun cas client français détaillé n’a été identifié dans cette sélection publique.",
-        "pricing": "Au 5 novembre 2026, la page tarifaire affiche un forfait gratuit, Starter à 20 $ par siège et par mois et Professional à 39 $ par siège et par mois, facturés annuellement, avec minimums de sièges ; Enterprise est sur devis."
+        "pricing": "Au 12 décembre 2026, la page tarifaire affiche un forfait gratuit, Starter à 20 $ par siège et par mois et Professional à 39 $ par siège et par mois, facturés annuellement, avec minimums de sièges ; Enterprise est sur devis."
       },
       "sources": [
         "https://www.exec.com/ai-roleplays",
@@ -1872,26 +1872,31 @@
         "https://www.exec.com/pricing",
         "https://www.exec.com/news/roleplays-inside-your-lms",
         "https://www.exec.com/solutions/employee-training",
-        "https://www.exec.com/see-exec"
+        "https://www.exec.com/see-exec",
+        "https://www.exec.com/news/introducing-suggested-updates",
+        "https://www.exec.com/news/introducing-the-exec-mcp-server",
+        "https://www.exec.com/news/introducing-group-roleplays"
       ],
       "disclosure": "Aucun lien commercial déclaré avec Guide RH.",
       "ideal_for": "Organisations qui veulent relier pratique conversationnelle, certification, reporting et coaching humain dans une même plateforme.",
       "strengths": [
-        "Scénarios et critères d’évaluation personnalisables à partir des contenus de l’entreprise.",
-        "Roleplays vocaux en français, avatars vidéo, scorecards détaillées et répétition ciblée avec un coach IA.",
-        "LTI 1.3, API et contrôles Enterprise publiquement documentés, avec coaching humain disponible dans la même plateforme."
+        "Scénarios et critères d’évaluation personnalisables à partir des contenus de l’entreprise ; Suggested Updates propose des corrections en brouillon lorsque les sources liées changent.",
+        "Roleplays vocaux en français, avatars vidéo, scorecards détaillées, pratique de groupe annoncée et répétition ciblée avec un coach IA.",
+        "LTI 1.3, API REST et serveur MCP publiquement documentés, avec coaching humain disponible dans la même plateforme."
       ],
       "limits": [
         "Les déclarations de sécurité ne constituent pas un audit indépendant ; localisation des données, sous-traitants, transferts et DPA doivent être vérifiés avant achat.",
         "Les offres publiques décrivent une plateforme logicielle, des fonctions de certification des apprenants et du coaching, mais ne documentent ni certificat Qualiopi ni prise en charge OPCO.",
         "Les témoignages publics consultés ne constituent pas une preuve de déploiement en France ; demander un cas comparable, son périmètre et un contact de référence.",
         "Les limites de séances, minimums de sièges et fonctions incluses varient selon le forfait publié.",
+        "Suggested Updates est annoncé en bêta pour Enterprise, avec une couverture dépendant des contenus Knowledge Hub attachés et des cours créés dans Course Builder ; un propriétaire doit encore approuver puis publier le brouillon.",
+        "Le serveur MCP respecte les droits Exec déclarés, mais le client doit aussi vérifier la conservation des conversations, les connecteurs, les journaux, la révocation et les autorisations propres à l’assistant choisi.",
         "La qualité du français, des avatars, du feedback et de l’intégration LMS doit être validée sur un pilote avec vos scénarios."
       ],
-      "pricing_public": "Gratuit ; Starter 20 $/siège/mois (minimum 5) ; Professional 39 $/siège/mois (minimum 15), facturation annuelle affichée ; Enterprise sur devis. Tarifs relevés le 5 novembre 2026, hors conversion et fiscalité.",
+      "pricing_public": "Gratuit ; Starter 20 $/siège/mois (minimum 5) ; Professional 39 $/siège/mois (minimum 15), facturation annuelle affichée ; Enterprise sur devis. Tarifs relus le 12 décembre 2026, hors conversion et fiscalité.",
       "french_clients": "Aucune référence française clairement documentée dans les sources consultées.",
       "tested_on": null,
-      "test_notes": "Analyse documentaire mise à jour le 5 novembre 2026 à partir des pages produit, démonstration, sécurité, tarification, intégration LMS, formation et coaching de l’éditeur. Aucun test standardisé Guide RH ni audit de conformité n’a été réalisé.",
+      "test_notes": "Analyse documentaire mise à jour le 12 décembre 2026 à partir des pages produit, démonstration, sécurité, tarification, intégration LMS, gouvernance de contenus, MCP, formation et coaching de l’éditeur. Aucun test standardisé Guide RH, test d’intégration ni audit de conformité n’a été réalisé.",
       "right_of_reply": "",
       "scores": {
         "langue-francaise": {
@@ -1901,7 +1906,7 @@
         },
         "rgpd-hebergement": {
           "score": 2,
-          "evidence": "L’éditeur déclare chiffrement au repos et TLS 1.2+, isolation logique, rétention configurable et SOC 2 Type II/SOC 3. Hébergement, sous-traitants, transferts et garanties RGPD pour la France ne sont pas détaillés sur cette page.",
+          "evidence": "L’éditeur déclare chiffrement au repos et TLS 1.2+, isolation logique, conservation configurable des contenus actifs, 30 jours pour les contenus supprimés et SOC 2 Type II/SOC 3. Sa formulation sur l’entraînement varie entre « jamais » et « sauf accord explicite ». Hébergement, sous-traitants, transferts, opt-in éventuel et garanties RGPD pour la France restent à contractualiser.",
           "source": "https://www.exec.com/enterprise-privacy"
         },
         "ai-act": {
@@ -1916,13 +1921,13 @@
         },
         "scenarios-personnalisables": {
           "score": 4,
-          "evidence": "Scenario Studio génère scénario, personnage et critères depuis le Knowledge Hub, des fichiers, une URL ou des documents connectés. Le contenu reste modifiable en langage naturel, avec durée, ligne d’ouverture, tentatives et seuil de réussite configurables.",
-          "source": "https://www.exec.com/demos/scenario-studio-overview"
+          "evidence": "Scenario Studio génère scénario, personnage et critères depuis les sources de l’entreprise. Suggested Updates surveille des sources liées, propose des corrections et les place en brouillon après approbation ; les apprenants gardent la version publiée jusqu’à une nouvelle publication. La bêta Enterprise ne couvre que les roleplays avec contenu Knowledge Hub attaché et les cours nouvellement créés dans Course Builder.",
+          "source": "https://www.exec.com/news/introducing-suggested-updates"
         },
         "voix-ou-texte": {
           "score": 4.5,
-          "evidence": "Le roleplay est une conversation vocale ; un avatar vidéo synchronisé peut être activé et le partage d’écran est documenté. Le débrief AI Coach accepte ensuite une conversation parlée ou écrite.",
-          "source": "https://www.exec.com/ai-roleplays"
+          "evidence": "Exec annonce des conversations vocales, avatars vidéo et partage d’écran. Les roleplays de groupe peuvent réunir jusqu’à quatre participants humains et quatre personnages IA, avec une scorecard individuelle ; l’éditeur indique que les sessions sont enregistrées et transcrites. Guide RH n’a pas testé ces modalités.",
+          "source": "https://www.exec.com/news/introducing-group-roleplays"
         },
         "analytics-feedback": {
           "score": 4,
@@ -1931,8 +1936,8 @@
         },
         "integration-lms": {
           "score": 3,
-          "evidence": "Exec documente LTI 1.3 : lancement dans le LMS, authentification via LTI et remontée des résultats. API, SSO/SCIM et intégrations sur mesure figurent aussi dans l’offre Enterprise publiée.",
-          "source": "https://www.exec.com/news/roleplays-inside-your-lms"
+          "evidence": "Exec documente LTI 1.3 pour le lancement LMS et la remontée des résultats, une API REST Enterprise et un serveur MCP inclus dans tous les forfaits. Pour MCP, chaque personne utilise son compte et ses droits Exec, avec aperçu avant publication et fin d’accès à la requête suivante après révocation. Tester séparément les droits, journaux, conservation et révocation côté assistant.",
+          "source": "https://www.exec.com/news/introducing-the-exec-mcp-server"
         },
         "prix": {
           "score": 2.5,
@@ -1970,6 +1975,10 @@
         {
           "date": "2026-11-05",
           "note": "Documentation des limites Qualiopi/OPCO et des références françaises, avec vérification des tarifs publics ; notes inchangées."
+        },
+        {
+          "date": "2026-12-12",
+          "note": "Gouvernance des mises à jour, bêta Enterprise, roleplays de groupe, accès MCP, rétention et ambiguïté sur l’opt-in d’entraînement documentés ; notes inchangées et aucun test produit ou d’intégration réalisé."
         }
       ]
     }

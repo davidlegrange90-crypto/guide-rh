@@ -1,0 +1,16 @@
+---
+title: "Exec : versions de contenu, roleplays de groupe et accès MCP"
+date: 2026-12-12
+description: "La fiche Exec précise le circuit de validation des mises à jour, les limites de la bêta, les roleplays de groupe et les contrôles d’accès du serveur MCP."
+pages: ["/roleplay-ia/exec", "/roleplay-ia", "/roleplay-ia/alternatives/exec", "/roleplay-ia/integration-lms", "/roleplay-ia/prix", "/roleplay-ia/rgpd-hebergement"]
+---
+
+La fiche Exec documente désormais **Suggested Updates**, une fonction annoncée en bêta pour les espaces Enterprise. Lorsque des sources liées changent, Exec examine les roleplays et cours concernés, classe les écarts et prépare des corrections. Rien ne change sans approbation : les corrections appliquées passent en brouillon et les apprenants conservent la version publiée jusqu’à une nouvelle publication. La couverture annoncée reste bornée aux roleplays auxquels un contenu Knowledge Hub est attaché et aux cours nouvellement créés dans Course Builder. Cette fonction réduit un travail de repérage ; elle ne remplace ni la validation métier ni le contrôle de la version publiée.
+
+Les **roleplays de groupe** peuvent, selon l’éditeur, réunir jusqu’à quatre participants humains face à un maximum de quatre personnages IA. Chaque participant reçoit une scorecard individuelle. Le partage d’écran, les avatars vidéo, l’enregistrement et la transcription sont annoncés. Un pilote doit encore vérifier la qualité des tours de parole, l’attribution des interventions, le consentement, les accès aux enregistrements et la fidélité des scores.
+
+Le **serveur MCP Exec** est annoncé comme inclus dans tous les forfaits. Chaque personne s’authentifie avec son propre compte Exec ; l’assistant voit les mêmes données que ce compte et affiche le résultat avant publication. Exec indique aussi que la suppression du connecteur ou la désactivation du compte coupe l’accès à la requête suivante. Ces contrôles ne couvrent pas automatiquement l’environnement de l’assistant : conservation des conversations, autres connecteurs, journaux, droits d’export et procédure de révocation doivent être vérifiés chez chaque opérateur retenu.
+
+La page Enterprise précise par ailleurs une conservation standard de 30 jours pour les contenus supprimés et des durées configurables pour les contenus actifs. Elle contient toutefois deux formulations différentes sur l’entraînement : une promesse de non-utilisation des données client et une FAQ ajoutant « sauf accord explicite ». Le contrat, le DPA et les réglages doivent donc établir sans ambiguïté le périmètre d’un éventuel opt-in, les sous-traitants, les transferts et la localisation.
+
+Sources officielles relues le 12 décembre 2026 : [Suggested Updates](https://www.exec.com/news/introducing-suggested-updates), [serveur MCP](https://www.exec.com/news/introducing-the-exec-mcp-server), [roleplays de groupe](https://www.exec.com/news/introducing-group-roleplays), [sécurité et confidentialité Enterprise](https://www.exec.com/enterprise-privacy) et [tarifs](https://www.exec.com/pricing). Les notes, formats, cas d’usage, disclosure et statut de test restent inchangés. Aucun test produit, test d’intégration, audit de sécurité ou avis juridique n’est revendiqué.
