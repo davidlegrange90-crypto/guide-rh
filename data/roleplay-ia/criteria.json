@@ -32,7 +32,7 @@
       "label": "Qualiopi / financement OPCO",
       "short": "Qualiopi",
       "weight": 6,
-      "description": "Certification Qualiopi de l'éditeur ou d'un partenaire formation, et retours d'expérience de prise en charge OPCO. 5 = Qualiopi + prises en charge documentées ; 0 = non finançable.",
+      "description": "Appréciation documentaire des éléments disponibles sur Qualiopi et la prise en charge OPCO : certification de l'organisme porteur ou partenaire, montage proposé et justificatifs cités. La note ne vaut ni preuve de certification, ni décision d'éligibilité : une note faible ou une absence de preuve ne suffit pas à conclure que le parcours est non finançable.",
       "page": true
     },
     {
