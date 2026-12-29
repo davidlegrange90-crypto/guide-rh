@@ -1572,7 +1572,6 @@
         "https://secondnature.ai/faqs/",
         "https://secondnature.ai/product/",
         "https://secondnature.ai/enterprise/",
-        "https://secondnature.ai/ai-role-play/",
         "https://secondnature.ai/blog/introducing-multi-persona-role-play/",
         "https://secondnature.ai/crm/",
         "https://secondnature.ai/blog/blend-second-nature-simulations-with-your-lms-with-scorm/",
@@ -1629,8 +1628,8 @@
         },
         "voix-ou-texte": {
           "score": 4.5,
-          "evidence": "La page AI Role Play annonce explicitement des simulations en chat, voix ou vidéo et montre un même scénario en vidéo et en chat. Confirmer les formats inclus dans l’offre, les navigateurs, l’accessibilité, l’enregistrement et la conservation de chaque média.",
-          "source": "https://secondnature.ai/ai-role-play/"
+          "evidence": "La FAQ de la page produit annonce des simulations en chat, voix et vidéo, avec un même scénario utilisable dans plusieurs formats. Confirmer les formats inclus dans l’offre, les navigateurs, l’accessibilité, l’enregistrement et la conservation de chaque média.",
+          "source": "https://secondnature.ai/product/"
         },
         "analytics-feedback": {
           "score": 4.5,
@@ -1682,6 +1681,10 @@
         {
           "date": "2026-12-05",
           "note": "Formats texte, voix et vidéo, multi-persona, création via MCP, catalogue CRM, flux SCORM et déclarations ISO 42001/AI Act actualisés ; incohérence GCP Pays-Bas/Azure signalée. Notes inchangées et aucun test produit réalisé."
+        },
+        {
+          "date": "2026-12-29",
+          "note": "Le lien du critère voix ou texte pointe vers la destination actuelle de la page produit ; les formats restent des déclarations de l’éditeur. Note et statut de test inchangés."
         }
       ]
     },
