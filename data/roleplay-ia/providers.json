@@ -1134,6 +1134,7 @@
         "https://www.uptale.io/fr/platform/service-uptale-factory",
         "https://support.uptale.io/hc/en-us/articles/37999590743965-Connect-to-your-LMS",
         "https://support.uptale.io/hc/en-us/articles/22033748996893-Connected-SCORM",
+        "https://support.uptale.io/hc/fr/articles/39740142048285-LTI-1-3",
         "https://www.uptale.io/fr/content/cas-client/monoprix-6-points-de-nps-grace-a-lia-conversationnelle/",
         "https://www.uptale.io/fr/content/cas-client/orange-hes-relation-client-maitriser-excellence-service-disc/"
       ],
@@ -1194,8 +1195,8 @@
         },
         "integration-lms": {
           "score": 3.5,
-          "evidence": "SCORM 1.2/2004 connecté renvoie score, statut et temps, reste en ligne et nécessite un nouvel export après modification ; les détails restent dans Uptale et le paquet ne joue pas en VR. LTI 1.3 renvoie le score et peut lancer la VR ; xAPI alimente le LRS du client. Confirmer ces flux avec le Roleplay acheté.",
-          "source": "https://support.uptale.io/hc/en-us/articles/37999590743965-Connect-to-your-LMS"
+          "evidence": "Selon le guide Uptale LTI 1.3, terminer ou fermer l’expérience peut remonter un score avec le statut « terminé » ; en mode « score seulement en cas de réussite », une session sous le seuil ne remonte rien. La note requiert le service de notes LTI (AGS). Dans le LMS cible, comparer fermeture anticipée, fin sous le seuil et réussite, option activée puis désactivée. Ne pas assimiler une cellule vide à un zéro ni « terminé » à « réussi ». Les autres guides Uptale détaillent le SCORM connecté (score, statut, durée et nouvel export après modification) et xAPI vers le LRS du client. Périmètre Roleplay IA à confirmer.",
+          "source": "https://support.uptale.io/hc/fr/articles/39740142048285-LTI-1-3"
         },
         "prix": {
           "score": 2,
@@ -1237,6 +1238,10 @@
         {
           "date": "2026-12-07",
           "note": "Tarifs Factory, crédits Roleplay, incohérence sur le self-service, instances de données et flux SCORM/LTI/xAPI actualisés depuis les sources Uptale. Notes inchangées et aucun test produit réalisé."
+        },
+        {
+          "date": "2026-12-30",
+          "note": "Guide LTI 1.3 ajouté : comportement du carnet à la fermeture et option de remontée conditionnée à la réussite. Note et statut de test inchangés."
         }
       ]
     },
