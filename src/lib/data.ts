@@ -11,6 +11,9 @@ export const COMPARISON_UPDATED = '2026-12-03';
 export const METHODOLOGY_UPDATED = '2026-11-10';
 export const PROVIDER_TEMPLATE_UPDATED = '2026-11-12';
 export const CRITERION_TEMPLATE_UPDATED = '2026-11-12';
+export const ALTERNATIVE_EDITORIAL_DATES: Partial<Record<string, string>> = {
+  yoodli: '2026-12-31',
+};
 export const CRITERIA: Criterion[] = criteriaFile.criteria;
 export const SCALE_NOTE: string = criteriaFile.scale;
 

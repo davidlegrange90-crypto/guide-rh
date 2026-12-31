@@ -1,4 +1,4 @@
-import { SITE, COMPARISON_UPDATED, METHODOLOGY_UPDATED, PROVIDER_TEMPLATE_UPDATED, CRITERION_TEMPLATE_UPDATED, rankedProviders, USE_CASES, CRITERIA } from '../lib/data';
+import { SITE, COMPARISON_UPDATED, METHODOLOGY_UPDATED, PROVIDER_TEMPLATE_UPDATED, CRITERION_TEMPLATE_UPDATED, ALTERNATIVE_EDITORIAL_DATES, rankedProviders, USE_CASES, CRITERIA } from '../lib/data';
 import { USE_CASE_PAGES, USE_CASE_TEMPLATE_UPDATED, CRITERION_PAGES } from '../lib/content-roleplay';
 import { GLOSSAIRE, GLOSSARY_INDEX_UPDATED, glossaryUpdated } from '../lib/glossaire';
 import { getCollection } from 'astro:content';
@@ -67,7 +67,7 @@ export async function GET() {
     lastmod.set(`/roleplay-ia/${provider.slug}`, providerDate);
 
     // Mirror the selection rendered by the alternatives page so its date only
-    // changes when the original profile or a displayed alternative changes.
+    // changes when the page, original profile or a displayed alternative changes.
     const all = providers.filter((candidate) => candidate.slug !== provider.slug);
     const shared = all.filter((candidate) => candidate.use_cases.some(
       (useCase) => provider.use_cases.includes(useCase),
@@ -76,7 +76,7 @@ export async function GET() {
     const alternativesDate = latestDate(
       [provider, ...alternatives].flatMap((candidate) =>
         candidate.changelog.map((change) => change.date)),
-      '2026-10-18',
+      ALTERNATIVE_EDITORIAL_DATES[provider.slug] ?? '2026-10-18',
     );
     lastmod.set(`/roleplay-ia/alternatives/${provider.slug}`, alternativesDate);
   }

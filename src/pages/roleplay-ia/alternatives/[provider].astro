@@ -4,7 +4,7 @@ import Byline from '../../../components/Byline.astro';
 import Transparence from '../../../components/Transparence.astro';
 import ScoreBadge from '../../../components/ScoreBadge.astro';
 import TableScroll from '../../../components/TableScroll.astro';
-import { SITE, CRITERIA, USE_CASES, rankedProviders } from '../../../lib/data';
+import { SITE, CRITERIA, USE_CASES, ALTERNATIVE_EDITORIAL_DATES, rankedProviders } from '../../../lib/data';
 
 export function getStaticPaths() {
   return rankedProviders().map((p) => ({ params: { provider: p.slug }, props: { p } }));
@@ -18,8 +18,8 @@ const url = `${SITE.url}/roleplay-ia/alternatives/${p.slug}`;
 const title = `Alternatives à ${p.name} : ${list.length} solutions de roleplay IA comparées`;
 const description = `Vous cherchez une alternative à ${p.name} pour le roleplay IA en formation ? ${list.length} solutions comparées sur le français, le RGPD, les scénarios, le feedback et le prix${french.length ? `, dont ${french.length} éditeurs français` : ''}.`;
 // The rendered page includes the original provider and every listed alternative.
-// Track their recorded changes, not the build date or an unrelated provider update.
-const updated = ['2026-10-18', ...[p, ...list].flatMap((x) => x.changelog.map((change: { date: string }) => change.date))].sort().at(-1)!;
+// Track editorial changes and those of the displayed providers, not the build date.
+const updated = [ALTERNATIVE_EDITORIAL_DATES[p.slug] ?? '2026-10-18', ...[p, ...list].flatMap((x) => x.changelog.map((change: { date: string }) => change.date))].sort().at(-1)!;
 const commonUseCases = (x: typeof p) => x.use_cases.filter((slug: string) => p.use_cases.includes(slug));
 const jsonld = [
   { '@type': 'Article', '@id': `${url}#article`, headline: title, description, url, inLanguage: 'fr-FR', datePublished: '2026-10-01', dateModified: updated,
@@ -51,6 +51,17 @@ const jsonld = [
     </tbody>
     </table>
   </TableScroll>
+
+  {p.slug === 'yoodli' && <>
+    <h2>Si le carnet de notes du LMS décide de la présélection</h2>
+    <p>Avant de remplacer Yoodli, définissez ce qui doit faire foi dans votre LMS : la remise d’un exercice, une note corrigée par un formateur ou l’atteinte d’un seuil. Deux intégrations peuvent remplir le même carnet à des moments différents.</p>
+    <ul class="list">
+      <li><strong>Yoodli :</strong> selon son <a href="https://support.yoodli.ai/en/articles/10046727-lms-integrations">guide des intégrations LMS</a>, une activité SCORM 1.2 transmet la note et la complétion à la remise. Si un formateur modifie ensuite la note, cette correction ne remonte pas par SCORM. Si le carnet doit refléter la note validée par le formateur, demandez une démonstration en LTI, que le guide indique compatible avec la notation humaine.</li>
+      <li><strong><a href="/roleplay-ia/uptale">Uptale</a> :</strong> son <a href="https://support.uptale.io/hc/fr/articles/39740142048285-LTI-1-3">guide LTI 1.3</a> décrit une remontée à la fin ou à la fermeture de la session. Si l’envoi est réservé aux réussites, une session sous le seuil ne transmet rien : une cellule vide n’est donc pas un zéro. Les réponses et le détail du parcours restent dans les rapports Uptale.</li>
+    </ul>
+    <p><strong>À faire en démonstration :</strong> créez un cours et un apprenant fictifs. Relevez séparément la note, la complétion et la réussite dans le carnet après une fermeture anticipée, une remise sous le seuil et une réussite. Si la correction humaine est indispensable, modifiez ensuite la note et vérifiez si le carnet reprend la valeur corrigée. Demandez de montrer où le formateur retrouve le détail qui justifie la note.</p>
+    <p class="text-sm text-muted">Documentation éditeur relue le 31 décembre 2026. Ce rapprochement ne couvre pas toutes les solutions du tableau. Guide RH n’a pas testé ces intégrations.</p>
+  </>}
 
   <h2>Pourquoi chercher une alternative à {p.name} ?</h2>
   <p>Une alternative peut être utile si votre besoin porte sur d’autres formats, intégrations ou cas d’usage. Notre fiche <a href={`/roleplay-ia/${p.slug}`}>{p.name}</a> présente les informations disponibles et les points à valider. Sans test standardisé publié, ces points ne sont pas des défauts constatés du produit.</p>
