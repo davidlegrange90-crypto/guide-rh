@@ -73,6 +73,16 @@ const jsonld = [
     <p class="text-sm text-muted">Comportement décrit par l’éditeur ; Guide RH n’a pas testé ces exports. Pour préparer la démonstration, voir aussi le <a href="/roleplay-ia/integration-lms">guide de vérification des intégrations LMS</a>.</p>
   </>}
 
+  {p.slug === 'ringover-pitch-room' && <>
+    <h2>Entraînement guidé ou évaluation sans aide ?</h2>
+    <p>Le <a href="https://support.ringover.com/en-gb/knowledge-base/40081123861905-how-to-make-a-call-with-pitch-room">guide Ringover de l’appel d’entraînement</a> décrit des réponses suggérées pendant l’appel et une analyse après la session. Une bonne performance avec des suggestions ne démontre pas que la personne sait répondre seule. Si l’objectif est une évaluation sans aide, vérifiez que l’assistance peut être désactivée pour ce passage, sans perdre le débrief après l’appel. Le guide ne précise pas ce réglage.</p>
+    <ol class="list">
+      <li>Demandez à chaque éditeur présélectionné de montrer le même exercice fictif en mode guidé, puis en mode sans aide. Vérifiez séparément le brief avant l’appel, les suggestions pendant l’appel et le débrief après. Si le mode sans aide n’est pas disponible, prévoyez une évaluation séparée.</li>
+      <li>Le <a href="https://support.ringover.com/en-gb/knowledge-base/44387735348753-how-to-create-a-persona-in-your-pitch-room">guide Ringover de création d’un persona</a> décrit l’accès par utilisateur ou groupe. Demandez de faire la démonstration avec deux comptes de cohortes différentes : qui peut lancer chaque exercice, et qui voit les résultats ? Le droit d’utiliser un persona ne suffit pas à établir le droit de consulter les résultats.</li>
+    </ol>
+    <p class="text-sm text-muted">Documentation éditeur, sans test réalisé par Guide RH. Pour définir une épreuve distincte de l’entraînement, voir le <a href="/roleplay-ia/certification">guide de validation des compétences</a>.</p>
+  </>}
+
   <h2>Pourquoi chercher une alternative à {p.name} ?</h2>
   <p>Une alternative peut être utile si votre besoin porte sur d’autres formats, intégrations ou cas d’usage. Notre fiche <a href={`/roleplay-ia/${p.slug}`}>{p.name}</a> présente les informations disponibles et les points à valider. Sans test standardisé publié, ces points ne sont pas des défauts constatés du produit.</p>
   {p.limits.length > 0 && <><h3>Points à vérifier avant de choisir</h3><ul class="list">{p.limits.map((limit: string) => <li>{limit}</li>)}</ul></>}

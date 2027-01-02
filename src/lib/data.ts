@@ -13,6 +13,7 @@ export const PROVIDER_TEMPLATE_UPDATED = '2026-11-12';
 export const CRITERION_TEMPLATE_UPDATED = '2026-11-12';
 export const ALTERNATIVE_EDITORIAL_DATES: Partial<Record<string, string>> = {
   hyperbound: '2027-01-01',
+  'ringover-pitch-room': '2027-01-02',
   yoodli: '2026-12-31',
 };
 export const CRITERIA: Criterion[] = criteriaFile.criteria;
